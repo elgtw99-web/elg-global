@@ -152,8 +152,9 @@ HERITAGE = [
 ]
 
 CATALOG = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
-# 首頁輪播：只用白底實拍照。(catalog.json 英文品名, 縮放倍率)；倍率讓各張產品看起來一樣大
-HERO = [('Hydrating Peptide Serum, 30 ml', 1.15), ('Ceramide Water Cream, 50 g', 0.92), ('ERENMAX Mandelic Acid Radiance Serum, 30 ml', 0.92), ('Essential Oil Bank 9GF Capsules, 30 pcs', 1.0), ('Firming Peptide Serum, 30 ml', 1.15)]
+# 首頁輪播：只用白底實拍照。(catalog.json 英文品名, 縮放倍率, 垂直位移%)
+# 依各張照片的產品範圍調整，讓每張的產品都佔框高約 72%、上下置中
+HERO = [('Hydrating Peptide Serum, 30 ml', 1.22, 1.2), ('Soothing Peptide Serum, 30 ml', 1.22, 1.2), ('Radiance Peptide Serum, 30 ml', 1.22, 1.2), ('Firming Peptide Serum, 30 ml', 1.22, 1.2)]
 
 # 工廠影片（自家 YouTube 頻道）。字幕依畫面文字與內容撰寫：(開始秒, 結束秒, 英文, 越南文)
 VIDEO_ID = "qeTNADGPAuo"
@@ -273,7 +274,7 @@ def page(lang):
     <p><a class="btn" href="#contact">{r("cta")}</a><a class="btn ghost" href="#products">{r("see")}</a></p>
   </div>
   <div class="slider">
-    {"".join(f'<div class="slide{" on" if k == 0 else ""}"><div class="frame"><img src="{by[n]["img"]}" alt="{e(by[n][lang])}" style="transform:scale({z})"></div><p>{e(by[n][lang])}</p></div>' for k, (n, z) in enumerate(HERO))}
+    {"".join(f'<div class="slide{" on" if k == 0 else ""}"><div class="frame"><img src="{by[n]["img"]}" alt="{e(by[n][lang])}" style="transform:translateY({y}%) scale({z})"></div><p>{e(by[n][lang])}</p></div>' for k, (n, z, y) in enumerate(HERO))}
     <div class="dots">{"".join(f'<button type="button" aria-label="{i + 1}"></button>' for i in range(len(HERO)))}</div>
   </div>
 </section>
