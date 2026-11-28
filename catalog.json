@@ -206,6 +206,20 @@
     "vi": "LAURA-MIER Mặt nạ chân, 3 miếng"
    },
    {
+    "code": "e345",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2020/06/12/5d23e27e58d29d7789d1d773add95e36-cr-627x627.jpg",
+    "en": "LAURA-MIER Rose Elbow Masks, 6 pcs",
+    "ja": "LAURA-MIER ローズ ひじマスク 6枚",
+    "vi": "LAURA-MIER Mặt nạ khuỷu tay hoa hồng, 6 miếng"
+   },
+   {
+    "code": "e347",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2020/06/12/aef43d26487ccf7f1fcab4b274412e7c-cr-627x627.jpg",
+    "en": "LAURA-MIER Rose Leg Masks, 6 pcs",
+    "ja": "LAURA-MIER ローズ レッグマスク 6枚",
+    "vi": "LAURA-MIER Mặt nạ chân (bắp chân) hoa hồng, 6 miếng"
+   },
+   {
     "code": "e496",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/02/29/1a2a40112606133e8cbfb081d9e664c8-cr-627x627.jpg",
     "en": "Intimate Area Care Mask, 3 pcs",
@@ -213,7 +227,7 @@
     "vi": "Mặt nạ chăm sóc vùng kín, 3 miếng"
    }
   ],
-  "total": 22,
+  "total": 24,
   "packs": [],
   "more": [
    {
