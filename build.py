@@ -49,6 +49,8 @@ T = {
           "E.L.Gは2011年に台湾・台南で設立されました。研究開発、製造、包装、薬事書類まで一つのチームが担当します。",
           "E.L.G được thành lập tại Đài Nam, Đài Loan năm 2011. Một đội ngũ phụ trách trọn vẹn nghiên cứu, sản xuất, đóng gói và hồ sơ pháp lý."),
  "showroom": t("Our showroom in Tainan, Taiwan", "台湾・台南の自社ショールーム", "Phòng trưng bày của chúng tôi tại Đài Nam, Đài Loan"),
+ "video_h": t("Factory video", "工場紹介動画", "Video giới thiệu nhà máy"),
+ "video_note": t("Subtitles appear below the video.", "字幕（英語・ベトナム語）は動画の下に表示されます。", "Phụ đề hiển thị bên dưới video."),
  "q_h": t("Quality you can document", "書類で示せる品質", "Chất lượng có hồ sơ chứng minh"),
  "cert_h": t("ISO 22716:2007 certificate", "ISO 22716:2007 認証書", "Chứng nhận ISO 22716:2007"),
  "cert_no": t("Certificate No.", "認証番号", "Số chứng nhận"),
@@ -152,6 +154,44 @@ CATALOG = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
 # 首頁輪播：只用白底實拍照。(catalog.json 英文品名, 縮放倍率)；倍率讓各張產品看起來一樣大
 HERO = [('Hydrating Peptide Serum, 30 ml', 1.15), ('Ceramide Water Cream, 50 g', 0.92), ('ERENMAX Mandelic Acid Radiance Serum, 30 ml', 0.92), ('Essential Oil Bank 9GF Capsules, 30 pcs', 1.0), ('Firming Peptide Serum, 30 ml', 1.15)]
 
+# 工廠影片（自家 YouTube 頻道）。字幕依畫面文字與內容撰寫：(開始秒, 結束秒, 英文, 越南文)
+VIDEO_ID = "qeTNADGPAuo"
+CUES = [
+ (0, 4.2, "E.L.G International Trading Co., Ltd.", "Công ty TNHH E.L.G International Trading"),
+ (4.2, 7, "Quality assurance · Professional OEM · Efficient production · Custom service", "Đảm bảo chất lượng · Gia công chuyên nghiệp · Sản xuất hiệu quả · Dịch vụ theo yêu cầu"),
+ (7, 12, "Filling equipment at work", "Thiết bị chiết rót đang vận hành"),
+ (12, 15, "Our production area and equipment", "Khu vực sản xuất và thiết bị của chúng tôi"),
+ (15, 18.4, "Production line in operation", "Dây chuyền sản xuất đang hoạt động"),
+ (18.4, 21.3, "Sheet mask OEM – from 1,000 pieces", "Gia công mặt nạ – từ 1.000 miếng"),
+ (21.3, 24.3, "Professional salon products in bulk", "Sỉ sản phẩm chuyên dụng cho salon"),
+ (24.3, 27.6, "Time capsules wholesale – from 1,000 capsules", "Sỉ viên nang dưỡng da – từ 1.000 viên"),
+ (27.6, 31, "Create your own brand", "Xây dựng thương hiệu riêng của bạn"),
+ (31, 35, "Sheet masks", "Mặt nạ giấy"),
+ (35, 37, "Hand and foot masks", "Mặt nạ tay và chân"),
+ (37, 41, "Skincare capsules", "Viên nang dưỡng da"),
+ (41, 43, "Eye masks", "Mặt nạ mắt"),
+ (43, 45, "Lip masks", "Mặt nạ môi"),
+ (45, 47, "Neck masks", "Mặt nạ cổ"),
+ (47, 49, "Eye patches", "Miếng dán mắt"),
+ (49, 53, "Creams and serums", "Kem dưỡng và serum"),
+ (53, 55, "Lip color", "Son môi"),
+ (55, 57, "Toners and skincare series", "Nước hoa hồng và bộ dưỡng da"),
+ (57, 59, "Essential oils", "Tinh dầu"),
+ (59, 61.5, "Fragrances", "Nước hoa"),
+ (61.5, 63, "A wide product range", "Danh mục sản phẩm đa dạng"),
+ (63, 68.2, "E.L.G – your manufacturing partner in Taiwan", "E.L.G – đối tác sản xuất của bạn tại Đài Loan"),
+]
+
+
+def srt(col):
+    ts = lambda x: "00:%02d:%02d,%03d" % (x // 60, int(x) % 60, round(x * 1000) % 1000)
+    return "\n".join(f"{n}\n{ts(c[0])} --> {ts(c[1])}\n{c[col]}\n" for n, c in enumerate(CUES, 1))
+
+
+(ROOT / "subtitles").mkdir(exist_ok=True)
+for col, code in ((2, "en"), (3, "vi")):
+    (ROOT / "subtitles" / f"elg-factory-{code}.srt").write_text(srt(col), encoding="utf-8")
+
 TYPES = [t("OEM (my formula / specification)", "OEM（処方・仕様持ち込み）", "OEM (công thức của tôi)"),
          t("ODM (develop for me)", "ODM（開発から依頼）", "ODM (phát triển giúp tôi)"),
          t("Private label (ready formulas)", "プライベートブランド（既存処方）", "Nhãn riêng (công thức có sẵn)"),
@@ -232,6 +272,13 @@ def page(lang):
 <section id="factory">
   <h2>{r("f_h")}</h2><p class="intro">{r("f_p")}</p>
   <figure class="shot"><img src="{up}img/showroom.jpg" width="270" height="360" alt="{r("showroom")}" loading="lazy"><figcaption>{r("showroom")}</figcaption></figure>
+  <h3 class="sub">{r("video_h")}</h3>
+  <div class="video">
+    <div class="screen"><iframe id="yt" src="https://www.youtube-nocookie.com/embed/{VIDEO_ID}?enablejsapi=1&playsinline=1&rel=0" title="{r("video_h")}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <p id="cap" aria-live="polite">{e(CUES[0][3 if lang == "vi" else 2])}</p>
+    <div class="subs"><button type="button" data-col="2" aria-pressed="{str(lang != "vi").lower()}">English</button><button type="button" data-col="3" aria-pressed="{str(lang == "vi").lower()}">Tiếng Việt</button></div>
+    <p class="note">{r("video_note")}</p>
+  </div>
   <h3 class="sub">{r("q_h")}</h3>
   <div class="grid three">{"".join(f'<div class="box"><h3>{e(q[lang][0])}</h3><p>{e(q[lang][1])}</p></div>' for q in QUALITY)}</div>
   <h3 class="sub">{r("cert_h")}</h3>
@@ -295,6 +342,12 @@ const go=n=>{{at=n%slides.length;slides.forEach((x,i)=>x.classList.toggle('on',i
 const play=()=>{{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>go(at+1),4500)}};
 dots.forEach((x,i)=>x.onclick=()=>{{go(i);play()}});
 go(0);play();
+const cues={json.dumps(CUES, ensure_ascii=False)},cap=document.getElementById('cap'),subs=[...document.querySelectorAll('.subs button')];
+let col={3 if lang == "vi" else 2},player,tick;
+const draw=()=>{{const t=player&&player.getCurrentTime?player.getCurrentTime():0;const c=cues.find(q=>t>=q[0]&&t<q[1]);cap.textContent=c?c[col]:''}};
+subs.forEach(b=>b.onclick=()=>{{col=+b.dataset.col;subs.forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}});
+window.onYouTubeIframeAPIReady=()=>{{player=new YT.Player('yt',{{host:'https://www.youtube-nocookie.com',events:{{onStateChange:ev=>{{clearInterval(tick);draw();if(ev.data===1)tick=setInterval(draw,200)}}}}}})}};
+const api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';document.head.appendChild(api);
 const f=document.getElementById('inquiry'),s=document.getElementById('status');
 f.onsubmit=async ev=>{{
   ev.preventDefault();
