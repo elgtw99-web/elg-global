@@ -72,6 +72,7 @@ T = {
             "Bảy loại mặt nạ lấy cảm hứng từ đặc sản Đài Nam, phù hợp cho nhà phân phối và quà tặng."),
  "line_h": t("Product catalogue", "製品カタログ", "Danh mục sản phẩm"),
  "line_p": t("Choose a category. Tap “Inquire” on any item to add it to your inquiry.", "カテゴリーを選び、気になる製品の「問い合わせる」を押してください。", "Chọn danh mục. Bấm “Hỏi hàng” ở sản phẩm bạn quan tâm."),
+ "also": t("Also available (photos on request)", "その他の対応製品（写真はお問い合わせください）", "Sản phẩm khác (gửi ảnh theo yêu cầu)"),
  "all": t("All", "すべて", "Tất cả"),
  "inq": t("Inquire", "問い合わせる", "Hỏi hàng"),
  "c_h": t("Tell us about your project", "ご相談内容をお聞かせください", "Hãy cho chúng tôi biết dự án của bạn"),
@@ -161,6 +162,7 @@ TYPES = [t("OEM (my formula / specification)", "OEM（処方・仕様持ち込�
 def page(lang):
     e = html.escape
     by = {i["en"]: i for c in CATALOG for i in c["items"]}
+    chips = lambda items: "".join(f'<a href="#contact" data-product="{e(i[lang])}">{e(i[lang])}</a>' for i in items)
     r = lambda k: e(T[k][lang])
     up = "../" if LANGS[lang][1] else ""
     langs = "".join(
@@ -169,6 +171,15 @@ def page(lang):
     card = lambda src, name: (
         f'<article class="card"><img src="{src}" alt="{e(name)}" loading="lazy"><h3>{e(name)}</h3>'
         f'<a href="#contact" data-product="{e(name)}">{r("inq")} →</a></article>')
+
+    def group(c):
+        packs = "".join(
+            f'<article class="pack"><img src="{p["img"]}" alt="{e(p[lang])}" loading="lazy"><div><h4>{e(p[lang])}</h4><div class="chips">{chips(p["items"])}</div></div></article>'
+            for p in c["packs"])
+        grid = f'<div class="grid five">{"".join(card(i["img"], i[lang]) for i in c["items"])}</div>' if c["items"] else ""
+        more = f'<div class="more"><h4>{r("also")}</h4><div class="chips">{chips(c["more"])}</div></div>' if c["more"] else ""
+        packs = f'<div class="packs">{packs}</div>' if packs else ""
+        return f'<div class="group" data-group="{c["key"]}"><h3 class="sub">{e(c[lang])}</h3>{packs}{grid}{more}</div>'
 
     def channel(label, value, href):
         if value:
@@ -247,8 +258,8 @@ def page(lang):
   <h2>{r("her_h")}</h2><p class="intro">{r("her_p")}</p>
   <div class="grid four">{"".join(card(G + p + "/Goods_Pict.webp", n[lang]) for p, n in HERITAGE)}</div>
   <h2>{r("line_h")}</h2><p class="intro">{r("line_p")}</p>
-  <div class="tabs"><button type="button" data-cat="" aria-pressed="false">{r("all")}</button>{"".join(f'<button type="button" data-cat="{c["key"]}" aria-pressed="false">{e(c[lang])} <small>{len(c["items"])}</small></button>' for c in CATALOG)}</div>
-  {"".join(f'<div class="group" data-group="{c["key"]}"><h3 class="sub">{e(c[lang])}</h3><div class="grid five">{"".join(card(i["img"], i[lang]) for i in c["items"])}</div></div>' for c in CATALOG)}
+  <div class="tabs"><button type="button" data-cat="" aria-pressed="false">{r("all")}</button>{"".join(f'<button type="button" data-cat="{c["key"]}" aria-pressed="false">{e(c[lang])} <small>{c["total"]}</small></button>' for c in CATALOG)}</div>
+  {"".join(group(c) for c in CATALOG)}
 </section>
 
 <section id="contact" class="dark">

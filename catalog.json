@@ -6,54 +6,58 @@
   "vi": "Mặt nạ",
   "items": [
    {
+    "code": "v383",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_688afecd214cf/Goods_Pict.webp?11",
     "en": "Repair Sheet Mask with PDRN",
     "ja": "PDRN配合 集中ケアマスク",
     "vi": "Mặt nạ phục hồi PDRN"
    },
    {
+    "code": "e313",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/24/23df68bc28c93d16055a19fc1bf4b57e-cr-627x627.jpg",
     "en": "Hyaluronic Acid Hydrating Mask, 25 g",
     "ja": "ヒアルロン酸 保湿マスク 25g",
     "vi": "Mặt nạ cấp ẩm hyaluronic 25 g"
    },
    {
+    "code": "e315",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/24/3edfa1732d5fc75b85f9a6e93fe0bd88-cr-627x627.jpg",
     "en": "EGF Revitalizing Mask, 25 g",
     "ja": "EGF配合 ハリツヤマスク 25g",
     "vi": "Mặt nạ EGF 25 g"
    },
    {
+    "code": "e407",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/24/d2a0ab335ae4ae20691db0838a6eff88-cr-627x627.jpg",
     "en": "Pore Refining Mask, 25 g",
     "ja": "毛穴引き締めマスク 25g",
     "vi": "Mặt nạ se khít lỗ chân lông 25 g"
    },
    {
+    "code": "e320",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/29/200b7e6374e5a4c86070c83b75b244c2-cr-627x627.jpg",
     "en": "Cooling Jelly Mask, 7 g",
     "ja": "ひんやりジェルマスク 7g",
     "vi": "Mặt nạ thạch mát lạnh 7 g"
    },
    {
+    "code": "e319",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/29/ebbc1ca534ca47cb794f76b053484d9a-cr-627x627.jpg",
     "en": "Charcoal Peel-off Nose Mask, 7 g",
     "ja": "竹炭ピールオフパック 7g",
     "vi": "Mặt nạ lột than tre 7 g"
    },
    {
+    "code": "e533",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/12/19/2f03f94089445de45af9b411abdcf8ac-cr-627x627.png",
     "en": "LAURA-MIER Magnetic Clarifying Mask",
     "ja": "LAURA-MIER マグネットクリアマスク",
     "vi": "LAURA-MIER Mặt nạ từ tính làm sáng"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_691dbd6826840/Goods_Pict.webp?4",
-    "en": "Collagen Jelly Mask (bulk)",
-    "ja": "コラーゲンジェリーマスク（業務用）",
-    "vi": "Mặt nạ thạch collagen (hàng rời)"
    }
-  ]
+  ],
+  "total": 7,
+  "packs": [],
+  "more": []
  },
  {
   "key": "eyelip",
@@ -62,58 +66,71 @@
   "vi": "Mắt & môi",
   "items": [
    {
+    "code": "e482",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/05/80526edc4a34ef2f93da4ec1a3bdeac2-cr-627x627.jpg",
     "en": "Black Gold Collagen C-shape Eye Mask",
     "ja": "ブラックゴールド コラーゲンC型アイマスク",
     "vi": "Mặt nạ mắt collagen chữ C vàng đen"
    },
    {
+    "code": "e483",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/05/63bf766b08fbcf3cdfe2bfa46ecf0b88-cr-627x627.jpg",
     "en": "Bamboo Charcoal C-shape Eye Mask",
     "ja": "竹炭C型アイマスク",
     "vi": "Mặt nạ mắt chữ C than tre"
    },
    {
+    "code": "e323",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/31/369e9ecb451fdc8f6a73654df8ea16f4-cr-627x627.jpg",
     "en": "Peptide Gold Collagen Jelly Eye Patches, 60 pcs",
     "ja": "ペプチド ゴールドアイパッチ 60枚",
     "vi": "Miếng dán mắt peptide vàng collagen, 60 miếng"
    },
    {
+    "code": "e324",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/31/dd66abc41a625bf8a42e20fdafad1c09-cr-627x627.jpg",
     "en": "Aloe Collagen Eye Patches, 60 pcs",
     "ja": "アロエ コラーゲンアイパッチ 60枚",
     "vi": "Miếng dán mắt collagen nha đam, 60 miếng"
    },
    {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67610ce81d7f9/Goods_Pict.webp?10",
-    "en": "Peptide & Ceramide Smile-line Patch",
-    "ja": "ペプチド＆セラミド 口元パッチ",
-    "vi": "Miếng dán rãnh cười peptide & ceramide"
-   },
-   {
+    "code": "e451",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/09/08/1149b20afeda8fc0d8e8ddd4c310d2dc-cr-627x627.jpg",
     "en": "ERENMAX Tripeptide Firming Eye Cream, 20 g",
     "ja": "ERENMAX 3種ペプチド アイクリーム 20g",
     "vi": "ERENMAX Kem mắt tripeptide 20 g"
    },
    {
+    "code": "e335",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/05/26/65f47360ac05b95ee8ee2918441d60a2-cr-627x627.jpg",
     "en": "Repairing Lip Mask",
     "ja": "集中ケア リップマスク",
     "vi": "Mặt nạ môi phục hồi"
    },
    {
+    "code": "e334",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/05/26/075fb5fffcf4bb5597ade14383452211-cr-627x627.jpg",
     "en": "Moisturizing Lip Mask",
     "ja": "保湿リップマスク",
     "vi": "Mặt nạ môi dưỡng ẩm"
    },
    {
+    "code": "e435",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/24/6e83213c773e80eb4e38b4f4e87eba54-cr-627x627.jpg",
     "en": "Fullerene Lip Mask",
     "ja": "フラーレン リップマスク",
     "vi": "Mặt nạ môi fullerene"
+   }
+  ],
+  "total": 9,
+  "packs": [],
+  "more": [
+   {
+    "code": "v337",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67610ce81d7f9/Goods_Pict.webp?10",
+    "en": "Peptide & Ceramide Smile-line Patch",
+    "ja": "ペプチド＆セラミド 口元パッチ",
+    "vi": "Miếng dán rãnh cười peptide & ceramide"
    }
   ]
  },
@@ -124,66 +141,81 @@
   "vi": "Serum & toner",
   "items": [
    {
+    "code": "e523",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/d5451b0024b3df278fde8b4e6686526b-cr-627x627.jpg",
     "en": "Hydrating Peptide Serum, 30 ml",
     "ja": "保湿ペプチド美容液 30ml",
     "vi": "Serum peptide cấp ẩm 30 ml"
    },
    {
+    "code": "e522",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/22f7fd78ea01471e96d19699c0f95e10-cr-627x627.jpg",
     "en": "Soothing Peptide Serum, 30 ml",
     "ja": "整肌ペプチド美容液 30ml",
     "vi": "Serum peptide làm dịu 30 ml"
    },
    {
+    "code": "e521",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/4435614ccd07db402c214c17060a0938-cr-627x627.jpg",
     "en": "Radiance Peptide Serum, 30 ml",
     "ja": "透明感ペプチド美容液 30ml",
     "vi": "Serum peptide làm rạng rỡ 30 ml"
    },
    {
+    "code": "e520",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/d6cd714fe09d6808e0acf91c6c72cbec-cr-627x627.jpg",
     "en": "Firming Peptide Serum, 30 ml",
     "ja": "ハリ ペプチド美容液 30ml",
     "vi": "Serum peptide săn chắc 30 ml"
    },
    {
+    "code": "e461",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2022/01/26/e5562a6e3e0606b98667a80874527b07-cr-627x627.jpg",
     "en": "ERENMAX Mandelic Acid Radiance Serum, 30 ml",
     "ja": "ERENMAX マンデル酸美容液 30ml",
     "vi": "ERENMAX Serum mandelic acid 30 ml"
    },
    {
+    "code": "e449",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/21/d98d18d923f91820c2499156f6cfbbc8-cr-627x627.jpg",
     "en": "ERENMAX Gold Hyaluronic Serum, 50 g",
     "ja": "ERENMAX ゴールドヒアルロン酸美容液 50g",
     "vi": "ERENMAX Serum vàng hyaluronic 50 g"
    },
    {
+    "code": "e538",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2026/01/27/4c4c591253d99a18fc9a465493f502f8-cr-627x627.jpg",
     "en": "Hibiscus Soothing Toner, 100 ml",
     "ja": "ハイビスカス整肌化粧水 100ml",
     "vi": "Nước hoa hồng dâm bụt làm dịu 100 ml"
    },
    {
+    "code": "e450",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/06/17/db973a45374c673515c240244f21546a-cr-627x627.jpg",
     "en": "Rose Hydrating Toner, 100 ml",
     "ja": "ローズ保湿化粧水 100ml",
     "vi": "Nước hoa hồng cấp ẩm 100 ml"
-   },
+   }
+  ],
+  "total": 11,
+  "packs": [],
+  "more": [
    {
+    "code": "v160",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6734274888882/Goods_Pict.webp?11",
     "en": "Peptide + Vitamin B3 Ampoules, 4 ml × 3",
     "ja": "ペプチド＆ビタミンB3アンプル 4ml×3",
     "vi": "Ống tinh chất peptide & B3, 4 ml × 3"
    },
    {
+    "code": "v159",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6734244ebf525/Goods_Pict.webp?9",
     "en": "Vitamin A Firming Ampoules, 4 ml × 3",
     "ja": "ビタミンA配合アンプル 4ml×3",
     "vi": "Ống tinh chất vitamin A, 4 ml × 3"
    },
    {
+    "code": "v158",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_673421e46458e/Goods_Pict.webp?9",
     "en": "Mung Bean Soothing Ampoules, 4 ml × 3",
     "ja": "緑豆 整肌アンプル 4ml×3",
@@ -198,30 +230,30 @@
   "vi": "Kem & lotion",
   "items": [
    {
+    "code": "e516",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/d369c9046e5caca140f9d8a8245b1e24-cr-627x627.jpg",
     "en": "Ceramide Water Cream, 50 g",
     "ja": "セラミド ウォータークリーム 50g",
     "vi": "Kem dưỡng ẩm ceramide 50 g"
    },
    {
+    "code": "e517",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/930f68a335985f486fe5b8db92e94d62-cr-627x627.jpg",
     "en": "Snail Polysaccharide Cream, 30 g",
     "ja": "カタツムリ多糖クリーム 30g",
     "vi": "Kem ốc sên 30 g"
    },
    {
+    "code": "e414",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/07/19/ee7b7bfd0f0273a7ed5c98592f507453-cr-627x627.jpg",
     "en": "ERENMAX Radiance Cream, 10 g",
     "ja": "ERENMAX 透明感クリーム 10g",
     "vi": "ERENMAX Kem làm sáng 10 g"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67611a6818c41/Goods_Pict.webp?15",
-    "en": "Crystal Radiance Essence, 30 g (bulk)",
-    "ja": "透明感エッセンス 30g（業務用）",
-    "vi": "Tinh chất sáng da 30 g (hàng rời)"
    }
-  ]
+  ],
+  "total": 3,
+  "packs": [],
+  "more": []
  },
  {
   "key": "clean",
@@ -230,30 +262,37 @@
   "vi": "Làm sạch",
   "items": [
    {
+    "code": "e318",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/12/11/57c0e870c71882da276994c45d93ebac-cr-627x627.jpg",
     "en": "Amino Acid Cleansing Mousse, 150 g",
     "ja": "アミノ酸洗顔ムース 150g",
     "vi": "Bọt rửa mặt amino acid 150 g"
    },
    {
+    "code": "e515",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/c0fee2baf956b420e0fa70817bd3b883-cr-627x627.jpg",
     "en": "2-in-1 Cleansing Gel, 50 ml",
     "ja": "W洗顔不要クレンジングジェル 50ml",
     "vi": "Gel tẩy trang rửa mặt 2 trong 1, 50 ml"
    },
    {
+    "code": "e321",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/24/600d5b1e9aecf435a05fb11eaa0cef01-cr-627x627.jpg",
     "en": "Aloe Gentle Peeling Gel, 100 g",
     "ja": "アロエ ピーリングジェル 100g",
     "vi": "Gel tẩy da chết nha đam 100 g"
    },
    {
+    "code": "e384",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/05/29/7097ed929e809a0e6dc17c0624b041f3-cr-627x627.jpg",
     "en": "Makeup Remover Pads, 60 pcs",
     "ja": "クレンジングコットン 60枚",
     "vi": "Bông tẩy trang, 60 miếng"
    }
-  ]
+  ],
+  "total": 4,
+  "packs": [],
+  "more": []
  },
  {
   "key": "capsule",
@@ -262,60 +301,72 @@
   "vi": "Viên nang dưỡng da",
   "items": [
    {
+    "code": "e457",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/13/dfd7b050d1b9423ac646a3c4c8e1c683-cr-627x627.jpg",
     "en": "EGF Time Capsules, 30 pcs",
     "ja": "EGFタイムカプセル 30粒",
     "vi": "Viên nang EGF, 30 viên"
    },
    {
+    "code": "e454",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/13/8d93992a09de7785dc5e95a8673faa26-cr-627x627.jpg",
     "en": "Moisture Repair Capsules, 25 pcs",
     "ja": "うるおいカプセル 25粒",
     "vi": "Viên nang dưỡng ẩm phục hồi, 25 viên"
    },
    {
+    "code": "e455",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/13/a35c212f8e34ffcbbeef209575ecb0db-cr-627x627.jpg",
     "en": "Black Pearl Capsules, 25 pcs",
     "ja": "黒真珠カプセル 25粒",
     "vi": "Viên nang ngọc trai đen, 25 viên"
    },
    {
+    "code": "e423",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/812c36d1745ef7ba892b76795dcf00d6-cr-627x627.jpg",
     "en": "Essential Oil Bank 9GF Capsules, 30 pcs",
     "ja": "Essential Oil Bank 9GFカプセル 30粒",
     "vi": "Essential Oil Bank Viên nang 9GF, 30 viên"
    },
    {
+    "code": "e426",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/65b884422fffa6ef3e995435cf765d1c-cr-627x627.jpg",
     "en": "Essential Oil Bank Smoothing Moisture Capsules",
     "ja": "Essential Oil Bank ハリ保湿カプセル",
     "vi": "Essential Oil Bank Viên nang làm mịn da"
    },
    {
+    "code": "e424",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/d4cfd8dadcf93f62a59057e41c79442b-cr-627x627.jpg",
     "en": "Essential Oil Bank Marine Eye Capsules",
     "ja": "Essential Oil Bank マリン アイカプセル",
     "vi": "Essential Oil Bank Viên nang mắt từ biển"
    },
    {
+    "code": "e427",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/2c12119ca574130528155d7e4d8c3e86-cr-627x627.jpg",
     "en": "Essential Oil Bank Repair Capsules",
     "ja": "Essential Oil Bank 集中ケアカプセル",
     "vi": "Essential Oil Bank Viên nang phục hồi"
    },
    {
+    "code": "e431",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/c0d2e2906dc0ae4041b05d43043d51e7-cr-627x627.jpg",
     "en": "Essential Oil Bank Pore Care Capsules",
     "ja": "Essential Oil Bank 毛穴ケアカプセル",
     "vi": "Essential Oil Bank Viên nang chăm sóc lỗ chân lông"
    },
    {
+    "code": "e432",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/1507b4191fa68c02bfbd8bcee79641bd-cr-627x627.jpg",
     "en": "Essential Oil Bank Ginger Oil Capsules, 10 pcs",
     "ja": "Essential Oil Bank ジンジャーオイルカプセル 10粒",
     "vi": "Essential Oil Bank Viên tinh dầu gừng, 10 viên"
    }
-  ]
+  ],
+  "total": 9,
+  "packs": [],
+  "more": []
  },
  {
   "key": "hair",
@@ -324,60 +375,65 @@
   "vi": "Viên dưỡng tóc",
   "items": [
    {
+    "code": "e416",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/28f9199ddd4173b3874dd9e47a79d676-cr-627x627.jpg",
     "en": "Leave-in Hair Capsules – Gold",
     "ja": "洗い流さないヘアカプセル ゴールド",
     "vi": "Viên dưỡng tóc không xả – Vàng"
    },
    {
+    "code": "e417",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/c8741a435f567f31431821b3821d96bd-cr-627x627.jpg",
     "en": "Leave-in Hair Capsules – Ruby",
     "ja": "洗い流さないヘアカプセル ルビー",
     "vi": "Viên dưỡng tóc không xả – Đỏ ruby"
    },
    {
+    "code": "e418",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/3d88da99f913c065cbd203796a05612f-cr-627x627.jpg",
     "en": "Leave-in Hair Capsules – Black",
     "ja": "洗い流さないヘアカプセル ブラック",
     "vi": "Viên dưỡng tóc không xả – Đen"
    },
    {
+    "code": "e419",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/aadead17c4223a12d6a3ea4c6b00dd4b-cr-627x627.jpg",
     "en": "Leave-in Hair Capsules – Pink",
     "ja": "洗い流さないヘアカプセル ピンク",
     "vi": "Viên dưỡng tóc không xả – Hồng"
    },
    {
+    "code": "e420",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/6cc4c6b2d9681efc047f61e54c164109-cr-627x627.jpg",
     "en": "Leave-in Hair Capsules – Violet",
     "ja": "洗い流さないヘアカプセル パープル",
     "vi": "Viên dưỡng tóc không xả – Tím"
    },
    {
+    "code": "e421",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/5497d36bc91b49ea795e643fa3ae5eaa-cr-627x627.jpg",
     "en": "Leave-in Hair Capsules – Green",
     "ja": "洗い流さないヘアカプセル グリーン",
     "vi": "Viên dưỡng tóc không xả – Xanh lá"
    },
    {
+    "code": "e469",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/e0174daf115ae5fe05489fe1ef8636c5-cr-627x627.jpg",
     "en": "English Fragrance Hair Capsules",
     "ja": "ヘアフレグランスカプセル（イングリッシュ）",
     "vi": "Viên dưỡng tóc hương Anh"
    },
    {
+    "code": "e470",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/06/16/d702beb7253bd0cf268f0b78423c6477-cr-627x627.jpg",
     "en": "Moroccan Fragrance Hair Capsules",
     "ja": "ヘアフレグランスカプセル（モロッカン）",
     "vi": "Viên dưỡng tóc hương Maroc"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_676114770a094/Goods_Pict.webp?11",
-    "en": "Plant-based Hair Care Lotion, 50 g (bulk)",
-    "ja": "植物由来ヘアケアミルク 50g（業務用）",
-    "vi": "Sữa dưỡng tóc thảo mộc 50 g (hàng rời)"
    }
-  ]
+  ],
+  "total": 8,
+  "packs": [],
+  "more": []
  },
  {
   "key": "body",
@@ -386,48 +442,60 @@
   "vi": "Cơ thể, tay & chân",
   "items": [
    {
+    "code": "e467",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2022/02/09/3c24600203283bfb7873607fdd56d880-cr-627x627.jpg",
     "en": "LAURA-MIER Hand & Foot Mask Set",
     "ja": "LAURA-MIER ハンド＆フットマスクセット",
     "vi": "LAURA-MIER Bộ mặt nạ tay & chân"
-   },
+   }
+  ],
+  "total": 8,
+  "packs": [],
+  "more": [
    {
+    "code": "v220",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6745805848f45/Goods_Pict.webp?6",
     "en": "Nourishing Hand Mask, 40 g",
     "ja": "ハンドマスク 40g",
     "vi": "Mặt nạ tay 40 g"
    },
    {
+    "code": "v221",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674580c8f260c/Goods_Pict.webp?7",
     "en": "Nourishing Foot Mask, 40 g",
     "ja": "フットマスク 40g",
     "vi": "Mặt nạ chân 40 g"
    },
    {
+    "code": "v326",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6760df62a30fd/Goods_Pict.webp?8",
     "en": "Firming Neck Mask, 20 g",
     "ja": "ネックマスク 20g",
     "vi": "Mặt nạ cổ 20 g"
    },
    {
+    "code": "v245",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6747dd7701c7e/Goods_Pict.webp?14",
     "en": "Revitalizing Neck Mask, 20 g",
     "ja": "ゴールド ネックマスク 20g",
     "vi": "Mặt nạ cổ cao cấp 20 g"
    },
    {
+    "code": "v248",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747e1b9ce456/Goods_Pict.webp?10",
     "en": "Peach Hydrating Hip Mask, 30 g",
     "ja": "ピーチ保湿ヒップマスク 30g",
     "vi": "Mặt nạ mông hương đào 30 g"
    },
    {
+    "code": "v244",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747dab54fd44/Goods_Pict.webp?11",
     "en": "Volcanic Mud Mask, 100 g",
     "ja": "火山泥パック 100g",
     "vi": "Mặt nạ bùn núi lửa 100 g"
    },
    {
+    "code": "v243",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6747d507926e1/Goods_Pict.webp?9",
     "en": "Moisturizing Massage Cream, 100 g",
     "ja": "保湿マッサージクリーム 100g",
@@ -442,88 +510,99 @@
   "vi": "Trang điểm",
   "items": [
    {
+    "code": "e514",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/25c38eb570063321270bff9ef0d4c7d5-cr-627x627.jpg",
     "en": "Tri-color Rainbow Primer, 40 g",
     "ja": "3色レインボー下地 40g",
     "vi": "Kem lót ba màu 40 g"
    },
    {
+    "code": "e518",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/0a9261e6c54ee16d99fc8614ef3c2c6b-cr-627x627.jpg",
     "en": "Glow Tone-up Cream, 50 ml",
     "ja": "トーンアップクリーム 50ml",
     "vi": "Kem nâng tông 50 ml"
    },
    {
+    "code": "e519",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/04/08/472f423a5f3b1e4fee5b79750b3f0341-cr-627x627.jpg",
     "en": "Porcelain Cushion Foundation, 15 g",
     "ja": "クッションファンデーション 15g",
     "vi": "Phấn nước cushion 15 g"
    },
    {
+    "code": "e554",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2026/04/28/606f3600c4ce327df1cfcaf1ed6e28af-cr-627x627.jpg",
     "en": "Luminous Flawless Liquid Foundation, 35 g",
     "ja": "ツヤ肌リキッドファンデーション 35g",
     "vi": "Kem nền mịn mượt 35 g"
    },
    {
+    "code": "v392",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_698adc71956ae/Goods_Pict.webp?1",
     "en": "Velvet Powder Foundation – Natural",
     "ja": "ベルベット パウダーファンデ ナチュラル",
     "vi": "Phấn phủ nền mịn – Tự nhiên"
    },
    {
+    "code": "e376",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2020/06/18/e90746deed604624646c21c62c1e50f5-cr-627x627.jpg",
     "en": "Ultra-fine Waterproof Liquid Eyeliner",
     "ja": "極細ウォータープルーフアイライナー",
     "vi": "Bút kẻ mắt nước chống thấm"
    },
    {
-    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2020/06/15/0418c4988f9f9578d88f2daea4de2e50-cr-627x627.jpg",
-    "en": "Magnetic Eyelash Set",
-    "ja": "マグネットつけまつげセット",
-    "vi": "Bộ mi giả từ tính"
-   },
-   {
-    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/05/07/eb6eb2317d63d14ee9df5b581e5fb2f7-cr-627x627.jpg",
-    "en": "LAURA-MIER Single Eyeshadow Refill",
-    "ja": "LAURA-MIER 単色アイシャドウ",
-    "vi": "LAURA-MIER Phấn mắt đơn"
-   },
-   {
+    "code": "e372",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2020/06/24/cb825465a36f7a035d6e1d94f953ebad-cr-627x627.jpg",
     "en": "LAURA-MIER 4D Galaxy Eyeshadow Cream, 5 g",
     "ja": "LAURA-MIER 4Dクリームシャドウ 5g",
     "vi": "LAURA-MIER Phấn mắt dạng kem 4D 5 g"
    },
    {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67d2983e6d5f2/Goods_Pict.webp?6",
-    "en": "Twist-up Eyebrow Pencil – Dark Brown",
-    "ja": "回転式アイブロウ ダークブラウン",
-    "vi": "Chì kẻ mày xoay – Nâu đậm"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674581e69031c/Goods_Pict.webp?5",
-    "en": "Botanical Eyelash Essence, 5 ml",
-    "ja": "まつげ美容液 5ml",
-    "vi": "Tinh chất dưỡng mi 5 ml"
-   },
-   {
+    "code": "e460",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2022/01/07/4d2d6b06fcdf9ed2657c3de7ac28bb70-cr-627x627.png",
     "en": "Color-changing Lipstick, 3.5 g",
     "ja": "温感リップ 3.5g",
     "vi": "Son đổi màu 3,5 g"
    },
    {
+    "code": "e459",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2022/01/07/3886efa41e684bbc4d4fe428418cf11b-cr-627x627.png",
     "en": "Lithospermum Tinted Lip Balm, 3.5 g",
     "ja": "紫根カラーリップ 3.5g",
     "vi": "Son dưỡng có màu tử thảo 3,5 g"
    },
    {
+    "code": "e508",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/08/21/3b98f840c152d2fca0c6d517f2e5ced6-cr-627x627.jpg",
     "en": "Botanical Tinted Lip Balm, 1.5 g",
     "ja": "ボタニカル カラーリップ 1.5g",
     "vi": "Son dưỡng màu thảo mộc 1,5 g"
+   }
+  ],
+  "total": 13,
+  "packs": [],
+  "more": [
+   {
+    "code": "e371",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/05/07/eb6eb2317d63d14ee9df5b581e5fb2f7-cr-627x627.jpg",
+    "en": "LAURA-MIER Single Eyeshadow Refill",
+    "ja": "LAURA-MIER 単色アイシャドウ",
+    "vi": "LAURA-MIER Phấn mắt đơn"
+   },
+   {
+    "code": "v370",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67d2983e6d5f2/Goods_Pict.webp?6",
+    "en": "Twist-up Eyebrow Pencil – Dark Brown",
+    "ja": "回転式アイブロウ ダークブラウン",
+    "vi": "Chì kẻ mày xoay – Nâu đậm"
+   },
+   {
+    "code": "v222",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674581e69031c/Goods_Pict.webp?5",
+    "en": "Botanical Eyelash Essence, 5 ml",
+    "ja": "まつげ美容液 5ml",
+    "vi": "Tinh chất dưỡng mi 5 ml"
    }
   ]
  },
@@ -534,78 +613,93 @@
   "vi": "Hương thơm & thư giãn",
   "items": [
    {
+    "code": "e400",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/02/24/77cd8bf09fa3d6cdf94e6470723c3082-cr-627x627.jpg",
     "en": "Midsummer Night Eau de Toilette, 50 ml",
     "ja": "真夏の夜 オードトワレ 50ml",
     "vi": "Nước hoa Đêm Hè 50 ml"
    },
    {
+    "code": "e401",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/02/24/a012565f05f2e52c7058e693b22d0253-cr-627x627.jpg",
     "en": "Morning Light Eau de Toilette, 50 ml",
     "ja": "朝の光 オードトワレ 50ml",
     "vi": "Nước hoa Nắng Mai 50 ml"
    },
    {
+    "code": "e403",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/02/24/1ddc7039dfdd66908c513b246bfc490e-cr-627x627.jpg",
     "en": "Secret Crush Eau de Toilette, 50 ml",
     "ja": "片想い オードトワレ 50ml",
     "vi": "Nước hoa Thầm Thương 50 ml"
    },
    {
+    "code": "e405",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/02/24/de465db616a1300900527687b7ca78df-cr-627x627.jpg",
     "en": "Coastal Walk Eau de Toilette, 50 ml",
     "ja": "海辺の散歩 オードトワレ 50ml",
     "vi": "Nước hoa Dạo Biển 50 ml"
    },
    {
+    "code": "e402",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/02/24/e550b381c585d44c745aebc35d4de22e-cr-627x627.jpg",
     "en": "Sweet Love Eau de Parfum, 50 ml",
     "ja": "甘い恋 オードパルファム 50ml",
     "vi": "Nước hoa Tình Ngọt 50 ml"
    },
    {
+    "code": "e404",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/02/24/291500fe54e354ce93d0b72a23bb4ee6-cr-627x627.jpg",
     "en": "First Encounter Eau de Parfum, 50 ml",
     "ja": "出逢い オードパルファム 50ml",
     "vi": "Nước hoa Gặp Gỡ 50 ml"
    },
    {
+    "code": "e395",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/03/08/36ee51eaf468c35895122253e2859e7d-cr-627x627.png",
     "en": "Rose Facial Oil, 100 ml",
     "ja": "ローズ フェイスオイル 100ml",
     "vi": "Dầu dưỡng mặt hoa hồng 100 ml"
    },
    {
+    "code": "e396",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2026/08/28/ac9fd85ffb6572bca368128148184a28-cr-627x627.jpg",
     "en": "Night Calm Essential Oil, 100 ml",
     "ja": "ナイトリラックス精油 100ml",
     "vi": "Tinh dầu thư giãn đêm 100 ml"
    },
    {
+    "code": "e485",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/11/22/cb393d1c54e0b323a5fb527c78e9ea1e-cr-627x627.jpeg",
     "en": "Steam Eye Mask, 5 pcs – Unscented",
     "ja": "蒸気アイマスク 5枚 無香料",
     "vi": "Mặt nạ mắt xông hơi 5 miếng – Không mùi"
    },
    {
+    "code": "e486",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/11/22/919e0e76f898c3e9e10d095eb7229e56-cr-627x627.jpeg",
     "en": "Steam Eye Mask, 5 pcs – Chamomile",
     "ja": "蒸気アイマスク 5枚 カモミール",
     "vi": "Mặt nạ mắt xông hơi 5 miếng – Cúc La Mã"
    },
    {
+    "code": "e487",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/11/22/b4cba50ddd97dfd25aac655dc1e528bf-cr-627x627.jpeg",
     "en": "Steam Eye Mask, 5 pcs – Rose",
     "ja": "蒸気アイマスク 5枚 ローズ",
     "vi": "Mặt nạ mắt xông hơi 5 miếng – Hoa hồng"
    },
    {
+    "code": "e489",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2023/11/22/18bfbebf287bf08bec20eab91b790ac7-cr-627x627.jpeg",
     "en": "Steam Eye Mask, 5 pcs – Lavender",
     "ja": "蒸気アイマスク 5枚 ラベンダー",
     "vi": "Mặt nạ mắt xông hơi 5 miếng – Oải hương"
    }
-  ]
+  ],
+  "total": 12,
+  "packs": [],
+  "more": []
  },
  {
   "key": "salon",
@@ -614,64 +708,418 @@
   "vi": "Salon & cỡ lớn",
   "items": [
    {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6aed7d20d4237/Goods_Pict.webp?2",
-    "en": "Firming Peptide Serum, 500 g",
-    "ja": "ハリ ペプチド美容液 500g",
-    "vi": "Serum peptide săn chắc 500 g"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6aed479e693ca/Goods_Pict.webp?2",
-    "en": "Hydrating Peptide Serum, 500 g",
-    "ja": "保湿ペプチド美容液 500g",
-    "vi": "Serum peptide cấp ẩm 500 g"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6904711c0a68a/Goods_Pict.webp?10",
-    "en": "Peptide & Psoralea Serum, 500 g",
-    "ja": "ペプチド＆補骨脂美容液 500g",
-    "vi": "Serum peptide & bổ cốt chỉ 500 g"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a7c08550947c/Goods_Pict.webp?3",
-    "en": "Gardenia Day & Night Cream, 500 g",
-    "ja": "クチナシ デイ＆ナイトクリーム 500g",
-    "vi": "Kem ngày đêm hoa dành dành 500 g"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a7befd3f1ada/Goods_Pict.webp?2",
-    "en": "Ocean Repair Essence Lotion, 500 g",
-    "ja": "オーシャン美容乳液 500g",
-    "vi": "Sữa dưỡng phục hồi biển 500 g"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a56effce3888/Goods_Pict.webp?3",
-    "en": "Ceramide Water Cream, 500 g",
-    "ja": "セラミド ウォータークリーム 500g",
-    "vi": "Kem dưỡng ẩm ceramide 500 g"
-   },
-   {
+    "code": "v395",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a0a6e6bd819e/Goods_Pict.webp?4",
     "en": "Time Radiance Cream, 50 g",
     "ja": "ツヤクリーム 50g",
     "vi": "Kem dưỡng bóng khỏe 50 g"
    },
    {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a50ac4cc0202/Goods_Pict.webp?2",
-    "en": "Intensive Freeze-dried Serum Set",
-    "ja": "凍結乾燥 美容液セット",
-    "vi": "Bộ tinh chất đông khô"
-   },
-   {
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6971e69dc1f67/Goods_Pict.webp?5",
-    "en": "Time Capsules, 1,000 pcs",
-    "ja": "美容カプセル 1,000粒",
-    "vi": "Viên nang dưỡng da, 1.000 viên"
-   },
-   {
+    "code": "v388",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6948ee7fd900c/Goods_Pict.webp?6",
     "en": "Calming Sleep Essential Oil, 500 ml",
     "ja": "リラックス精油 500ml",
     "vi": "Tinh dầu thư giãn 500 ml"
+   }
+  ],
+  "total": 31,
+  "packs": [
+   {
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_685a1faa23322/Goods_Pict.webp?6",
+    "en": "500 g pump bottle",
+    "ja": "500g ポンプボトル",
+    "vi": "Chai vòi 500 g",
+    "items": [
+     {
+      "code": "v404",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6aed7d20d4237/Goods_Pict.webp?2",
+      "en": "Firming Peptide Serum, 500 g",
+      "ja": "ハリ ペプチド美容液 500g",
+      "vi": "Serum peptide săn chắc 500 g"
+     },
+     {
+      "code": "v403",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6aed479e693ca/Goods_Pict.webp?2",
+      "en": "Hydrating Peptide Serum, 500 g",
+      "ja": "保湿ペプチド美容液 500g",
+      "vi": "Serum peptide cấp ẩm 500 g"
+     },
+     {
+      "code": "v385",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6904711c0a68a/Goods_Pict.webp?10",
+      "en": "Peptide & Psoralea Serum, 500 g",
+      "ja": "ペプチド＆補骨脂美容液 500g",
+      "vi": "Serum peptide & bổ cốt chỉ 500 g"
+     },
+     {
+      "code": "v379",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_685a1faa23322/Goods_Pict.webp?6",
+      "en": "Hibiscus Soothing Serum, 500 g",
+      "ja": "ハイビスカス整肌美容液 500g",
+      "vi": "Serum dâm bụt làm dịu 500 g"
+     },
+     {
+      "code": "v375",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67f8d969d017d/Goods_Pict.webp?7",
+      "en": "PDRN Revitalizing Serum, 500 g",
+      "ja": "PDRN配合 美容液 500g",
+      "vi": "Serum PDRN 500 g"
+     },
+     {
+      "code": "v286",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67493f32e85d8/Goods_Pict.webp?13",
+      "en": "Blue Copper Peptide Serum, 500 g",
+      "ja": "ブルーコッパーペプチド美容液 500g",
+      "vi": "Serum peptide đồng xanh 500 g"
+     },
+     {
+      "code": "v287",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67494023c1a79/Goods_Pict.webp?11",
+      "en": "Mandelic Acid Radiance Serum, 500 g",
+      "ja": "マンデル酸美容液 500g",
+      "vi": "Serum mandelic acid 500 g"
+     },
+     {
+      "code": "v150",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6723759626fd6/Goods_Pict.webp?7",
+      "en": "Gold Hyaluronic Serum, 500 g",
+      "ja": "ゴールドヒアルロン酸美容液 500g",
+      "vi": "Serum vàng hyaluronic 500 g"
+     },
+     {
+      "code": "v330",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6760e53fc9c1d/Goods_Pict.webp?18",
+      "en": "Succinic Acid Serum, 500 g",
+      "ja": "コハク酸美容液 500g",
+      "vi": "Serum axit succinic 500 g"
+     },
+     {
+      "code": "v203",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67400784bb184/Goods_Pict.webp?12",
+      "en": "Tripeptide Firming Eye Cream, 500 g",
+      "ja": "3種ペプチド アイクリーム 500g",
+      "vi": "Kem mắt tripeptide 500 g"
+     },
+     {
+      "code": "v400",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a7c08550947c/Goods_Pict.webp?3",
+      "en": "Gardenia Day & Night Cream, 500 g",
+      "ja": "クチナシ デイ＆ナイトクリーム 500g",
+      "vi": "Kem ngày đêm hoa dành dành 500 g"
+     },
+     {
+      "code": "v398",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a7befd3f1ada/Goods_Pict.webp?2",
+      "en": "Ocean Repair Essence Lotion, 500 g",
+      "ja": "オーシャン美容乳液 500g",
+      "vi": "Sữa dưỡng phục hồi biển 500 g"
+     },
+     {
+      "code": "v397",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a56effce3888/Goods_Pict.webp?3",
+      "en": "Ceramide Water Cream, 500 g",
+      "ja": "セラミド ウォータークリーム 500g",
+      "vi": "Kem dưỡng ẩm ceramide 500 g"
+     },
+     {
+      "code": "v331",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6760e61ad6151/Goods_Pict.webp?13",
+      "en": "Blue Copper Pearl Cream, 500 g",
+      "ja": "ブルーコッパー パールクリーム 500g",
+      "vi": "Kem ngọc trai peptide đồng 500 g"
+     },
+     {
+      "code": "v334",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6760e83aac41d/Goods_Pict.webp?12",
+      "en": "Tone-up Cream, 500 g",
+      "ja": "トーンアップクリーム 500g",
+      "vi": "Kem nâng tông 500 g"
+     },
+     {
+      "code": "v333",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6760e7c99c2d8/Goods_Pict.webp?12",
+      "en": "Liquid Foundation, 500 g",
+      "ja": "リキッドファンデーション 500g",
+      "vi": "Kem nền dạng lỏng 500 g"
+     },
+     {
+      "code": "v380",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_685a267a8c68c/Goods_Pict.webp?10",
+      "en": "Scalp Care Essence, 500 g",
+      "ja": "頭皮ケアエッセンス 500g",
+      "vi": "Tinh chất chăm sóc da đầu 500 g"
+     }
+    ]
+   },
+   {
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_674fe8b285cf6/Goods_Pict.webp?16",
+    "en": "1,000 g pump bottle",
+    "ja": "1,000g ポンプボトル",
+    "vi": "Chai vòi 1.000 g",
+    "items": [
+     {
+      "code": "v296",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_674fe8b285cf6/Goods_Pict.webp?16",
+      "en": "Hyaluronic Acid Concentrate Plus, 1,000 g",
+      "ja": "ヒアルロン酸原液プラス 1,000g",
+      "vi": "Tinh chất hyaluronic Plus 1.000 g"
+     },
+     {
+      "code": "v295",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674fe2e4d085b/Goods_Pict.webp?10",
+      "en": "Rose Hydrating Toner, 1,000 g",
+      "ja": "ローズ保湿化粧水 1,000g",
+      "vi": "Nước hoa hồng cấp ẩm 1.000 g"
+     },
+     {
+      "code": "v292",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67496f969585d/Goods_Pict.webp?25",
+      "en": "2-in-1 Cleansing Gel, 1,000 g",
+      "ja": "クレンジングジェル 1,000g",
+      "vi": "Gel tẩy trang rửa mặt 1.000 g"
+     },
+     {
+      "code": "v297",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674fed23e4de8/Goods_Pict.webp?14",
+      "en": "Amino Acid Cleansing Mousse, 1,000 g",
+      "ja": "アミノ酸洗顔ムース 1,000g",
+      "vi": "Bọt rửa mặt amino acid 1.000 g"
+     },
+     {
+      "code": "v253",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747e7a41599c/Goods_Pict.webp?7",
+      "en": "Radiance Cream, 1,000 g (pre-order)",
+      "ja": "透明感クリーム 1,000g（予約制）",
+      "vi": "Kem làm sáng 1.000 g (đặt trước)"
+     },
+     {
+      "code": "v343",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_676121acc4641/Goods_Pict.webp?8",
+      "en": "Rose Cream, 1,000 g",
+      "ja": "ローズクリーム 1,000g",
+      "vi": "Kem hoa hồng 1.000 g"
+     },
+     {
+      "code": "v290",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6749514ff393f/Goods_Pict.webp?12",
+      "en": "Body Radiance Cream, 1,000 g",
+      "ja": "ボディ用 透明感クリーム 1,000g",
+      "vi": "Kem dưỡng sáng cơ thể 1.000 g"
+     }
+    ]
+   },
+   {
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_689165d4d2337/Goods_Pict.webp?6",
+    "en": "Capsules, 1,000 pcs per bag",
+    "ja": "カプセル 1袋1,000粒",
+    "vi": "Viên nang, túi 1.000 viên",
+    "items": [
+     {
+      "code": "v389",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6971e69dc1f67/Goods_Pict.webp?5",
+      "en": "Time Capsules, 1,000 pcs",
+      "ja": "美容カプセル 1,000粒",
+      "vi": "Viên nang dưỡng da, 1.000 viên"
+     },
+     {
+      "code": "v384",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_689165d4d2337/Goods_Pict.webp?6",
+      "en": "Radiance Time Capsules, 1,000 pcs (bag)",
+      "ja": "透明感カプセル 1,000粒（袋）",
+      "vi": "Viên nang làm sáng, 1.000 viên (túi)"
+     },
+     {
+      "code": "v172",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6735bc69bc9f6/Goods_Pict.webp?19",
+      "en": "9GF Time Capsules, 1,000 pcs (bag)",
+      "ja": "9GFカプセル 1,000粒（袋）",
+      "vi": "Viên nang 9GF, 1.000 viên (túi)"
+     },
+     {
+      "code": "v171",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6735b9b10260f/Goods_Pict.webp?11",
+      "en": "Vitamin C Collagen Capsules, 1,000 pcs (bag)",
+      "ja": "ビタミンCコラーゲンカプセル 1,000粒（袋）",
+      "vi": "Viên nang vitamin C collagen, 1.000 viên (túi)"
+     }
+    ]
+   }
+  ],
+  "more": [
+   {
+    "code": "v396",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6a50ac4cc0202/Goods_Pict.webp?2",
+    "en": "Intensive Freeze-dried Serum Set",
+    "ja": "凍結乾燥 美容液セット",
+    "vi": "Bộ tinh chất đông khô"
+   }
+  ]
+ },
+ {
+  "key": "blank",
+  "en": "Private-label ready (unlabelled)",
+  "ja": "PB向け（無地ボトル・無地包装）",
+  "vi": "Sẵn cho nhãn riêng (chưa dán nhãn)",
+  "items": [
+   {
+    "code": "v351",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67ad46b0e9877/Goods_Pict.webp?11",
+    "en": "Hydrating Peptide Serum, 30 ml",
+    "ja": "保湿ペプチド美容液 30ml",
+    "vi": "Serum peptide cấp ẩm 30 ml"
+   },
+   {
+    "code": "v358",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67ad4bef2f9f0/Goods_Pict.webp?20",
+    "en": "Firming Peptide Serum, 30 ml",
+    "ja": "ハリ ペプチド美容液 30ml",
+    "vi": "Serum peptide săn chắc 30 ml"
+   },
+   {
+    "code": "v357",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67ad4bbfbe213/Goods_Pict.webp?16",
+    "en": "Radiance Peptide Serum, 30 ml",
+    "ja": "透明感ペプチド美容液 30ml",
+    "vi": "Serum peptide làm rạng rỡ 30 ml"
+   },
+   {
+    "code": "v341",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67611a6818c41/Goods_Pict.webp?15",
+    "en": "Crystal Radiance Essence, 30 g",
+    "ja": "透明感エッセンス 30g",
+    "vi": "Tinh chất sáng da 30 g"
+   },
+   {
+    "code": "v354",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67ad4ae9ee2a8/Goods_Pict.webp?11",
+    "en": "Ceramide Water Cream, 50 g",
+    "ja": "セラミド ウォータークリーム 50g",
+    "vi": "Kem dưỡng ẩm ceramide 50 g"
+   },
+   {
+    "code": "v359",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67ad4c19eb03a/Goods_Pict.webp?19",
+    "en": "Snail Polysaccharide Cream, 30 g",
+    "ja": "カタツムリ多糖クリーム 30g",
+    "vi": "Kem ốc sên 30 g"
+   },
+   {
+    "code": "v355",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67ad4b2ba6428/Goods_Pict.webp?13",
+    "en": "2-in-1 Cleansing Gel, 50 ml",
+    "ja": "クレンジングジェル 50ml",
+    "vi": "Gel tẩy trang rửa mặt 50 ml"
+   },
+   {
+    "code": "v324",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6760dc4fb9cfc/Goods_Pict.webp?23",
+    "en": "Amino Acid Cleansing Mousse, 150 g",
+    "ja": "アミノ酸洗顔ムース 150g",
+    "vi": "Bọt rửa mặt amino acid 150 g"
+   },
+   {
+    "code": "v353",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67ad4a6f4d950/Goods_Pict.webp?12",
+    "en": "Glow Tone-up Cream, 50 ml",
+    "ja": "トーンアップクリーム 50ml",
+    "vi": "Kem nâng tông 50 ml"
+   },
+   {
+    "code": "v352",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67ad47b31c761/Goods_Pict.webp?16",
+    "en": "Porcelain Cushion Foundation, 15 g",
+    "ja": "クッションファンデーション 15g",
+    "vi": "Phấn nước cushion 15 g"
+   },
+   {
+    "code": "v339",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_676114770a094/Goods_Pict.webp?11",
+    "en": "Plant-based Hair Care Lotion, 50 g",
+    "ja": "植物由来ヘアケアミルク 50g",
+    "vi": "Sữa dưỡng tóc thảo mộc 50 g"
+   },
+   {
+    "code": "v376",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6833ccc03cec1/Goods_Pict.webp?11",
+    "en": "Hydrating Ice Mask",
+    "ja": "ひんやり保湿マスク",
+    "vi": "Mặt nạ băng cấp ẩm"
+   },
+   {
+    "code": "v387",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_691dbd6826840/Goods_Pict.webp?4",
+    "en": "Collagen Jelly Mask",
+    "ja": "コラーゲンジェリーマスク",
+    "vi": "Mặt nạ thạch collagen"
+   }
+  ],
+  "total": 21,
+  "packs": [
+   {
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_675fdee48a77e/Goods_Pict.webp?18",
+    "en": "Unlabelled sheet mask pouch",
+    "ja": "無地パウチ入りシートマスク",
+    "vi": "Mặt nạ giấy gói trơn",
+    "items": [
+     {
+      "code": "v317",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_675fdee48a77e/Goods_Pict.webp?18",
+      "en": "Hyaluronic Hydrating Mask, 25 g",
+      "ja": "ヒアルロン酸 保湿マスク 25g",
+      "vi": "Mặt nạ cấp ẩm hyaluronic 25 g"
+     },
+     {
+      "code": "v323",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6760db25ae731/Goods_Pict.webp?15",
+      "en": "Radiance Sheet Mask, 25 g",
+      "ja": "透明感シートマスク 25g",
+      "vi": "Mặt nạ làm sáng da 25 g"
+     },
+     {
+      "code": "v322",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6760daf9a785b/Goods_Pict.webp?15",
+      "en": "Emulsion Repair Mask",
+      "ja": "乳液タイプ 集中ケアマスク",
+      "vi": "Mặt nạ sữa phục hồi"
+     },
+     {
+      "code": "v321",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6760dad6bea87/Goods_Pict.webp?13",
+      "en": "Soothing Repair Mask",
+      "ja": "整肌マスク",
+      "vi": "Mặt nạ làm dịu phục hồi"
+     },
+     {
+      "code": "v320",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6760da83b00d3/Goods_Pict.webp?14",
+      "en": "Bifida Ferment & Reishi Mask",
+      "ja": "ビフィズス菌発酵＆霊芝マスク",
+      "vi": "Mặt nạ men bifida & linh chi"
+     }
+    ]
+   }
+  ],
+  "more": [
+   {
+    "code": "v338",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67610eec94a2c/Goods_Pict.webp?16",
+    "en": "Soft-focus Primer Cream, 35 g",
+    "ja": "ソフトフォーカス下地 35g",
+    "vi": "Kem lót mịn da 35 g"
+   },
+   {
+    "code": "v344",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6761262b3eb47/Goods_Pict.webp?24",
+    "en": "Luminous Liquid Foundation, 35 g",
+    "ja": "ツヤ肌リキッドファンデーション 35g",
+    "vi": "Kem nền mịn mượt 35 g"
+   },
+   {
+    "code": "v223",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674586eb46d7f/Goods_Pict.webp?8",
+    "en": "Botanical Eyelash Essence, 5 ml",
+    "ja": "まつげ美容液 5ml",
+    "vi": "Tinh chất dưỡng mi 5 ml"
    }
   ]
  },
@@ -682,17 +1130,22 @@
   "vi": "Chăm sóc vùng kín",
   "items": [
    {
+    "code": "e525",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/05/20/b58ea72226b9b48c15e89fd778128f4a-cr-627x627.jpg",
     "en": "Intimate Cleansing Mousse, 100 ml",
     "ja": "デリケートゾーン用ソープ 100ml",
     "vi": "Bọt vệ sinh vùng kín 100 ml"
    },
    {
+    "code": "e524",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/05/20/4855a33d7b0e892838490687725a8e4c-cr-627x627.jpg",
     "en": "Intimate Refreshing Spray, 60 ml",
     "ja": "デリケートゾーン用ミスト 60ml",
     "vi": "Xịt thơm mát vùng kín 60 ml"
    }
-  ]
+  ],
+  "total": 2,
+  "packs": [],
+  "more": []
  }
 ]
