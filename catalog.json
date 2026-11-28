@@ -240,6 +240,184 @@
   ]
  },
  {
+  "key": "ampoule",
+  "en": "Ampoules",
+  "ja": "アンプル",
+  "vi": "Ống tinh chất (ampoule)",
+  "items": [],
+  "total": 20,
+  "packs": [
+   {
+    "crop": "background-size:260%;background-position:100% 100%",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67481f2cad489/Goods_Pict.webp?12",
+    "en": "10 ml ampoule, clear vial",
+    "ja": "10ml アンプル（透明バイアル）",
+    "vi": "Ống 10 ml, lọ trong",
+    "items": [
+     {
+      "code": "v266",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_674821254a63e/Goods_Pict.webp?15",
+      "en": "Hyaluronic Acid Ampoule, 10 ml",
+      "ja": "ヒアルロン酸アンプル 10ml",
+      "vi": "Ống tinh chất Hyaluronic acid 10 ml"
+     },
+     {
+      "code": "v267",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6748218bdd2e8/Goods_Pict.webp?12",
+      "en": "Vitamin B5 Hydrating Ampoule, 10 ml",
+      "ja": "ビタミンB5保湿アンプル 10ml",
+      "vi": "Ống tinh chất Cấp ẩm vitamin B5 10 ml"
+     },
+     {
+      "code": "v265",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67481f2cad489/Goods_Pict.webp?12",
+      "en": "Silk Protein Ampoule, 10 ml",
+      "ja": "シルクプロテインアンプル 10ml",
+      "vi": "Ống tinh chất Protein tơ tằm 10 ml"
+     },
+     {
+      "code": "v268",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6748260952330/Goods_Pict.webp?10",
+      "en": "Black Snail Moisture Ampoule, 10 ml",
+      "ja": "黒カタツムリ保湿アンプル 10ml",
+      "vi": "Ống tinh chất Dưỡng ẩm ốc sên đen 10 ml"
+     },
+     {
+      "code": "v272",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482c9d14bf9/Goods_Pict.webp?8",
+      "en": "Blue Copper Peptide Ampoule, 10 ml",
+      "ja": "ブルーコッパーペプチドアンプル 10ml",
+      "vi": "Ống tinh chất Peptide đồng xanh 10 ml"
+     },
+     {
+      "code": "v273",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482d0862ba4/Goods_Pict.webp?9",
+      "en": "Hexapeptide Radiance Ampoule, 10 ml",
+      "ja": "ヘキサペプチド透明感アンプル 10ml",
+      "vi": "Ống tinh chất Hexapeptide làm rạng rỡ 10 ml"
+     },
+     {
+      "code": "v274",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482d45d1991/Goods_Pict.webp?9",
+      "en": "EGF Firming Ampoule, 10 ml",
+      "ja": "EGFハリアンプル 10ml",
+      "vi": "Ống tinh chất EGF săn chắc 10 ml"
+     },
+     {
+      "code": "v276",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482e14f4229/Goods_Pict.webp?7",
+      "en": "Niacinamide Radiance Ampoule, 10 ml",
+      "ja": "ナイアシンアミド透明感アンプル 10ml",
+      "vi": "Ống tinh chất Niacinamide làm sáng 10 ml"
+     },
+     {
+      "code": "v275",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482dd479e44/Goods_Pict.webp?7",
+      "en": "Tranexamic Acid Radiance Ampoule, 10 ml",
+      "ja": "トラネキサム酸透明感アンプル 10ml",
+      "vi": "Ống tinh chất Tranexamic acid làm sáng 10 ml"
+     },
+     {
+      "code": "v278",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482ead4ac08/Goods_Pict.webp?7",
+      "en": "Arbutin Radiance Ampoule, 10 ml",
+      "ja": "アルブチン透明感アンプル 10ml",
+      "vi": "Ống tinh chất Arbutin làm sáng 10 ml"
+     },
+     {
+      "code": "v280",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482f233db59/Goods_Pict.webp?9",
+      "en": "Glycolic Acid Renewal Ampoule, 10 ml",
+      "ja": "グリコール酸角質ケアアンプル 10ml",
+      "vi": "Ống tinh chất Glycolic acid tái tạo 10 ml"
+     },
+     {
+      "code": "v279",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482ee3c0497/Goods_Pict.webp?7",
+      "en": "Fruit Acid Renewal Ampoule, 10 ml",
+      "ja": "フルーツ酸角質ケアアンプル 10ml",
+      "vi": "Ống tinh chất Axit trái cây tái tạo 10 ml"
+     }
+    ]
+   },
+   {
+    "crop": "background-size:260%;background-position:100% 100%",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6748268f73d10/Goods_Pict.webp?8",
+    "en": "10 ml ampoule, amber vial",
+    "ja": "10ml アンプル（遮光バイアル）",
+    "vi": "Ống 10 ml, lọ nâu",
+    "items": [
+     {
+      "code": "v269",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6748268f73d10/Goods_Pict.webp?8",
+      "en": "Licorice Soothing Ampoule, 10 ml",
+      "ja": "甘草エキス整肌アンプル 10ml",
+      "vi": "Ống tinh chất Làm dịu cam thảo 10 ml"
+     },
+     {
+      "code": "v270",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482c077f4f6/Goods_Pict.webp?7",
+      "en": "Witch Hazel Balancing Ampoule, 10 ml",
+      "ja": "ハマメリス皮脂バランスアンプル 10ml",
+      "vi": "Ống tinh chất Cân bằng dầu cây phỉ 10 ml"
+     },
+     {
+      "code": "v271",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482c4a4ca72/Goods_Pict.webp?7",
+      "en": "Centella Soothing Ampoule, 10 ml",
+      "ja": "ツボクサ整肌アンプル 10ml",
+      "vi": "Ống tinh chất Làm dịu rau má 10 ml"
+     },
+     {
+      "code": "v281",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67482fd828fbf/Goods_Pict.webp?10",
+      "en": "Fullerene Radiance Ampoule, 10 ml",
+      "ja": "フラーレン透明感アンプル 10ml",
+      "vi": "Ống tinh chất Fullerene làm rạng rỡ 10 ml"
+     },
+     {
+      "code": "v283",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6748304b008db/Goods_Pict.webp?9",
+      "en": "Micro-gold Firming Ampoule, 10 ml",
+      "ja": "ゴールドハリアンプル 10ml",
+      "vi": "Ống tinh chất Vi hạt vàng săn chắc 10 ml"
+     }
+    ]
+   },
+   {
+    "crop": "aspect-ratio:2/1;background-size:125%;background-position:35% 88%",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6734244ebf525/Goods_Pict.webp?9",
+    "en": "4 ml × 3 ampoule sets",
+    "ja": "4ml×3本セット",
+    "vi": "Bộ 3 ống 4 ml",
+    "items": [
+     {
+      "code": "v160",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6734274888882/Goods_Pict.webp?11",
+      "en": "Peptide + Vitamin B3 Ampoules, 4 ml × 3",
+      "ja": "ペプチド＆ビタミンB3アンプル 4ml×3",
+      "vi": "Ống tinh chất peptide & B3, 4 ml × 3"
+     },
+     {
+      "code": "v159",
+      "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6734244ebf525/Goods_Pict.webp?9",
+      "en": "Vitamin A Firming Ampoules, 4 ml × 3",
+      "ja": "ビタミンA配合アンプル 4ml×3",
+      "vi": "Ống tinh chất vitamin A, 4 ml × 3"
+     },
+     {
+      "code": "v158",
+      "img": "https://www.elgvip.com.tw/upload/Goods/Goods_673421e46458e/Goods_Pict.webp?9",
+      "en": "Mung Bean Soothing Ampoules, 4 ml × 3",
+      "ja": "緑豆 整肌アンプル 4ml×3",
+      "vi": "Ống tinh chất đậu xanh làm dịu, 4 ml × 3"
+     }
+    ]
+   }
+  ],
+  "more": []
+ },
+ {
   "key": "serum",
   "en": "Serums & toners",
   "ja": "美容液・化粧水",
@@ -302,31 +480,9 @@
     "vi": "Nước hoa hồng cấp ẩm 100 ml"
    }
   ],
-  "total": 11,
+  "total": 8,
   "packs": [],
-  "more": [
-   {
-    "code": "v160",
-    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6734274888882/Goods_Pict.webp?11",
-    "en": "Peptide + Vitamin B3 Ampoules, 4 ml × 3",
-    "ja": "ペプチド＆ビタミンB3アンプル 4ml×3",
-    "vi": "Ống tinh chất peptide & B3, 4 ml × 3"
-   },
-   {
-    "code": "v159",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6734244ebf525/Goods_Pict.webp?9",
-    "en": "Vitamin A Firming Ampoules, 4 ml × 3",
-    "ja": "ビタミンA配合アンプル 4ml×3",
-    "vi": "Ống tinh chất vitamin A, 4 ml × 3"
-   },
-   {
-    "code": "v158",
-    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_673421e46458e/Goods_Pict.webp?9",
-    "en": "Mung Bean Soothing Ampoules, 4 ml × 3",
-    "ja": "緑豆 整肌アンプル 4ml×3",
-    "vi": "Ống tinh chất đậu xanh làm dịu, 4 ml × 3"
-   }
-  ]
+  "more": []
  },
  {
   "key": "cream",
@@ -882,6 +1038,7 @@
   "total": 31,
   "packs": [
    {
+    "crop": "",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_685a1faa23322/Goods_Pict.webp?6",
     "en": "500 g pump bottle",
     "ja": "500g ポンプボトル",
@@ -1009,6 +1166,7 @@
     ]
    },
    {
+    "crop": "",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_674fe8b285cf6/Goods_Pict.webp?16",
     "en": "1,000 g pump bottle",
     "ja": "1,000g ポンプボトル",
@@ -1066,6 +1224,7 @@
     ]
    },
    {
+    "crop": "",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_689165d4d2337/Goods_Pict.webp?6",
     "en": "Capsules, 1,000 pcs per bag",
     "ja": "カプセル 1袋1,000粒",
@@ -1213,6 +1372,7 @@
   "total": 21,
   "packs": [
    {
+    "crop": "",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_675fdee48a77e/Goods_Pict.webp?18",
     "en": "Unlabelled sheet mask pouch",
     "ja": "無地パウチ入りシートマスク",

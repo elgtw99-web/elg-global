@@ -213,9 +213,14 @@ def page(lang):
         f'<article class="card"><img src="{src}" alt="{e(name)}" loading="lazy"><h3>{e(name)}</h3>'
         f'<a href="#contact" data-product="{e(name)}">{r("inq")} →</a></article>')
 
+    def media(p):
+        if p.get("crop"):
+            return f'<div class="crop" role="img" aria-label="{e(p[lang])}" style="background-image:url({p["img"]});{p["crop"]}"></div>'
+        return f'<img src="{p["img"]}" alt="{e(p[lang])}" loading="lazy">'
+
     def group(c):
         packs = "".join(
-            f'<article class="pack"><img src="{p["img"]}" alt="{e(p[lang])}" loading="lazy"><div><h4>{e(p[lang])}</h4><div class="chips">{chips(p["items"])}</div></div></article>'
+            f'<article class="pack">{media(p)}<div><h4>{e(p[lang])}</h4><div class="chips">{chips(p["items"])}</div></div></article>'
             for p in c["packs"])
         grid = f'<div class="grid five">{"".join(card(i["img"], i[lang]) for i in c["items"])}</div>' if c["items"] else ""
         more = f'<div class="more"><h4>{r("also")}</h4><div class="chips">{chips(c["more"])}</div></div>' if c["more"] else ""

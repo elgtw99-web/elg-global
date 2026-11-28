@@ -110,3 +110,4 @@ footer{text-align:center;padding:24px;font-size:12px;color:#888}
  .list .grid.five{grid-template-columns:repeat(2,1fr)}
 }
 .catalog{scroll-margin-top:90px}
+.crop{width:100%;aspect-ratio:1;align-self:center;background-repeat:no-repeat;background-color:#faf6f7}
