@@ -75,6 +75,7 @@ T = {
  "line_h": t("Product catalogue", "製品カタログ", "Danh mục sản phẩm"),
  "line_p": t("Choose a category. Tap “Inquire” on any item to add it to your inquiry.", "カテゴリーを選び、気になる製品の「問い合わせる」を押してください。", "Chọn danh mục. Bấm “Hỏi hàng” ở sản phẩm bạn quan tâm."),
  "also": t("Also available (photos on request)", "その他の対応製品（写真はお問い合わせください）", "Sản phẩm khác (gửi ảnh theo yêu cầu)"),
+ "cat_h": t("Categories", "カテゴリー", "Danh mục"),
  "all": t("All", "すべて", "Tất cả"),
  "inq": t("Inquire", "問い合わせる", "Hỏi hàng"),
  "c_h": t("Tell us about your project", "ご相談内容をお聞かせください", "Hãy cho chúng tôi biết dự án của bạn"),
@@ -301,11 +302,13 @@ def page(lang):
 </section>
 
 <section id="products">
+  <h2>{r("line_h")}</h2><p class="intro">{r("line_p")}</p>
+  <div class="catalog">
+  <aside class="tabs"><b>{r("cat_h")}</b><button type="button" data-cat="" aria-pressed="false">{r("all")}</button>{"".join(f'<button type="button" data-cat="{c["key"]}" aria-pressed="false">{e(c[lang])} <small>{c["total"]}</small></button>' for c in CATALOG)}</aside>
+  <div class="list">{"".join(group(c) for c in CATALOG)}</div>
+  </div>
   <h2>{r("her_h")}</h2><p class="intro">{r("her_p")}</p>
   <div class="grid four">{"".join(card(G + p + "/Goods_Pict.webp", n[lang]) for p, n in HERITAGE)}</div>
-  <h2>{r("line_h")}</h2><p class="intro">{r("line_p")}</p>
-  <div class="tabs"><button type="button" data-cat="" aria-pressed="false">{r("all")}</button>{"".join(f'<button type="button" data-cat="{c["key"]}" aria-pressed="false">{e(c[lang])} <small>{c["total"]}</small></button>' for c in CATALOG)}</div>
-  {"".join(group(c) for c in CATALOG)}
 </section>
 
 <section id="contact" class="dark">
@@ -334,7 +337,7 @@ const C={js};
 document.querySelectorAll('[data-product]').forEach(a=>a.onclick=()=>{{document.getElementById('product').value=a.dataset.product}});
 const tabs=[...document.querySelectorAll('.tabs button')];
 const show=c=>{{tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===c));document.querySelectorAll('.group').forEach(g=>g.hidden=!!c&&g.dataset.group!==c)}};
-tabs.forEach(b=>b.onclick=()=>show(b.dataset.cat));
+tabs.forEach(b=>b.onclick=()=>{{show(b.dataset.cat);document.querySelector('.catalog').scrollIntoView()}});
 show('');
 const slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.dots button')];
 let at=0,timer;
