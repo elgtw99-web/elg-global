@@ -40,7 +40,6 @@ T = {
            "E.L.Gはフェイスマスクとスキンケアの工場直取引パートナーです。処方開発から包装、書類作成、ISO 22716（化粧品GMP）に基づく製造まで一貫して対応します。",
            "E.L.G là đối tác trực tiếp từ nhà máy cho mặt nạ và sản phẩm chăm sóc da: từ công thức, bao bì, hồ sơ đến sản xuất theo GMP mỹ phẩm ISO 22716."),
  "see": t("View products", "製品を見る", "Xem sản phẩm"),
- "illus": t("Illustrative image", "画像はイメージです", "Hình ảnh minh họa"),
  "s1": t("Company established", "会社設立", "Năm thành lập"),
  "s2": t("Cosmetic GMP (AFNOR)", "化粧品GMP（AFNOR）", "GMP mỹ phẩm (AFNOR)"),
  "s3": t("Sheet mask MOQ (pcs)", "マスク最小ロット（枚）", "MOQ mặt nạ (miếng)"),
@@ -71,7 +70,9 @@ T = {
  "her_p": t("Seven sheet masks inspired by local specialities of Tainan, ready for distributors and gift retail.",
             "台南の特産品から着想を得た7種のシートマスク。代理店販売やギフト向けに。",
             "Bảy loại mặt nạ lấy cảm hứng từ đặc sản Đài Nam, phù hợp cho nhà phân phối và quà tặng."),
- "line_h": t("Skincare line", "スキンケア製品", "Dòng chăm sóc da"),
+ "line_h": t("Product catalogue", "製品カタログ", "Danh mục sản phẩm"),
+ "line_p": t("Choose a category. Tap “Inquire” on any item to add it to your inquiry.", "カテゴリーを選び、気になる製品の「問い合わせる」を押してください。", "Chọn danh mục. Bấm “Hỏi hàng” ở sản phẩm bạn quan tâm."),
+ "all": t("All", "すべて", "Tất cả"),
  "inq": t("Inquire", "問い合わせる", "Hỏi hàng"),
  "c_h": t("Tell us about your project", "ご相談内容をお聞かせください", "Hãy cho chúng tôi biết dự án của bạn"),
  "c_p": t("Share the product type, quantity and target market so we can prepare a useful reply.",
@@ -146,14 +147,9 @@ HERITAGE = [
  ("Goods/Goods_6ae45c4ce67e7", t("Burdock Root Purifying Mask", "ごぼう 毛穴すっきりマスク", "Mặt nạ thanh lọc ngưu bàng")),
 ]
 
-PRODUCTS = [
- (Q + "2025/04/08/d5451b0024b3df278fde8b4e6686526b.jpg", t("Hydrating Peptide Serum, 30 ml", "保湿ペプチド美容液 30ml", "Serum peptide cấp ẩm 30 ml")),
- (Q + "2026/01/27/4c4c591253d99a18fc9a465493f502f8.jpg", t("Hibiscus Soothing Toner", "ハイビスカス 整肌化粧水", "Nước hoa hồng dịu da hoa dâm bụt")),
- (O + "2026/10/serum-photo-composite.webp", t("Peptide & soothing serums", "ペプチド・整肌美容液", "Serum peptide & làm dịu")),
- (O + "2026/10/mask-photo-composite.webp", t("Brightening & soothing sheet masks, 25 g", "透明感・整肌シートマスク 25g", "Mặt nạ sáng da & làm dịu 25 g")),
- (O + "2025/05/S__80642051-scaled.jpg", t("Black sheet masks", "ブラックシートマスク", "Mặt nạ đen")),
- (O + "2021/09/S__80642054-scaled.jpg", t("Boxed skincare series", "スキンケアシリーズ（箱入り）", "Bộ dưỡng da đóng hộp")),
-]
+CATALOG = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+# 首頁輪播（第一張固定是台南特色面膜拼圖），填 catalog.json 裡的英文品名
+HERO = ["EGF Time Capsules, 30 pcs", "Aloe Gentle Peeling Gel, 100 g", "Black Pearl Capsules, 25 pcs", "Hydrating Peptide Serum, 30 ml"]
 
 TYPES = [t("OEM (my formula / specification)", "OEM（処方・仕様持ち込み）", "OEM (công thức của tôi)"),
          t("ODM (develop for me)", "ODM（開発から依頼）", "ODM (phát triển giúp tôi)"),
@@ -164,6 +160,7 @@ TYPES = [t("OEM (my formula / specification)", "OEM（処方・仕様持ち込�
 
 def page(lang):
     e = html.escape
+    by = {i["en"]: i for c in CATALOG for i in c["items"]}
     r = lambda k: e(T[k][lang])
     up = "../" if LANGS[lang][1] else ""
     langs = "".join(
@@ -211,7 +208,11 @@ def page(lang):
     <p class="lead">{r("lead")}</p>
     <p><a class="btn" href="#contact">{r("cta")}</a><a class="btn ghost" href="#products">{r("see")}</a></p>
   </div>
-  <figure><img src="{O}2026/06/banner_lab_asian.png" alt=""><figcaption>{r("illus")}</figcaption></figure>
+  <div class="slider">
+    <div class="slide on"><div class="collage">{"".join(f'<img src="{G}{HERITAGE[i][0]}/Goods_Pict.webp" alt="{e(HERITAGE[i][1][lang])}">' for i in (0, 2, 4, 5))}</div><p>{r("her_h")}</p></div>
+    {"".join(f'<div class="slide"><img src="{by[n]["img"]}" alt="{e(by[n][lang])}"><p>{e(by[n][lang])}</p></div>' for n in HERO)}
+    <div class="dots">{"".join(f'<button type="button" aria-label="{i + 1}"></button>' for i in range(len(HERO) + 1))}</div>
+  </div>
 </section>
 <div class="stats">
   <div><b>2011</b><span>{r("s1")}</span></div><div><b>ISO 22716</b><span>{r("s2")}</span></div>
@@ -245,8 +246,9 @@ def page(lang):
 <section id="products">
   <h2>{r("her_h")}</h2><p class="intro">{r("her_p")}</p>
   <div class="grid four">{"".join(card(G + p + "/Goods_Pict.webp", n[lang]) for p, n in HERITAGE)}</div>
-  <h2>{r("line_h")}</h2>
-  <div class="grid three">{"".join(card(src, n[lang]) for src, n in PRODUCTS)}</div>
+  <h2>{r("line_h")}</h2><p class="intro">{r("line_p")}</p>
+  <div class="tabs"><button type="button" data-cat="" aria-pressed="false">{r("all")}</button>{"".join(f'<button type="button" data-cat="{c["key"]}" aria-pressed="false">{e(c[lang])} <small>{len(c["items"])}</small></button>' for c in CATALOG)}</div>
+  {"".join(f'<div class="group" data-group="{c["key"]}"><h3 class="sub">{e(c[lang])}</h3><div class="grid five">{"".join(card(i["img"], i[lang]) for i in c["items"])}</div></div>' for c in CATALOG)}
 </section>
 
 <section id="contact" class="dark">
@@ -273,6 +275,16 @@ def page(lang):
 <script>
 const C={js};
 document.querySelectorAll('[data-product]').forEach(a=>a.onclick=()=>{{document.getElementById('product').value=a.dataset.product}});
+const tabs=[...document.querySelectorAll('.tabs button')];
+const show=c=>{{tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===c));document.querySelectorAll('.group').forEach(g=>g.hidden=!!c&&g.dataset.group!==c)}};
+tabs.forEach(b=>b.onclick=()=>show(b.dataset.cat));
+show(tabs[1].dataset.cat);
+const slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.dots button')];
+let at=0,timer;
+const go=n=>{{at=n%slides.length;slides.forEach((x,i)=>x.classList.toggle('on',i===at));dots.forEach((x,i)=>x.classList.toggle('on',i===at))}};
+const play=()=>{{clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>go(at+1),4500)}};
+dots.forEach((x,i)=>x.onclick=()=>{{go(i);play()}});
+go(0);play();
 const f=document.getElementById('inquiry'),s=document.getElementById('status');
 f.onsubmit=async ev=>{{
   ev.preventDefault();
