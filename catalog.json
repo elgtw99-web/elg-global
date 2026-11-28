@@ -60,10 +60,10 @@
   "more": []
  },
  {
-  "key": "eyelip",
-  "en": "Eye & lip care",
-  "ja": "目元・口元ケア",
-  "vi": "Mắt & môi",
+  "key": "targeted",
+  "en": "Targeted care masks",
+  "ja": "部分用ケアマスク",
+  "vi": "Mặt nạ chăm sóc từng vùng",
   "items": [
    {
     "code": "e482",
@@ -94,11 +94,18 @@
     "vi": "Miếng dán mắt collagen nha đam, 60 miếng"
    },
    {
-    "code": "e451",
-    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/09/08/1149b20afeda8fc0d8e8ddd4c310d2dc-cr-627x627.jpg",
-    "en": "ERENMAX Tripeptide Firming Eye Cream, 20 g",
-    "ja": "ERENMAX 3種ペプチド アイクリーム 20g",
-    "vi": "ERENMAX Kem mắt tripeptide 20 g"
+    "code": "v300",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_675a879ccd6fe/Goods_Pict.webp?8",
+    "en": "Pearl Hyaluronic Eye Mask, 6 g",
+    "ja": "パール＆ヒアルロン酸アイマスク 6g",
+    "vi": "Mặt nạ mắt ngọc trai hyaluronic 6 g"
+   },
+   {
+    "code": "v299",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_675a861d57b11/Goods_Pict.webp?8",
+    "en": "Gold Radiance Eye Mask, 6 g",
+    "ja": "ゴールド透明感アイマスク 6g",
+    "vi": "Mặt nạ mắt vàng làm sáng 6 g"
    },
    {
     "code": "e335",
@@ -120,17 +127,101 @@
     "en": "Fullerene Lip Mask",
     "ja": "フラーレン リップマスク",
     "vi": "Mặt nạ môi fullerene"
-   }
-  ],
-  "total": 9,
-  "packs": [],
-  "more": [
+   },
    {
     "code": "v337",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67610ce81d7f9/Goods_Pict.webp?10",
     "en": "Peptide & Ceramide Smile-line Patch",
     "ja": "ペプチド＆セラミド 口元パッチ",
     "vi": "Miếng dán rãnh cười peptide & ceramide"
+   },
+   {
+    "code": "v326",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6760df62a30fd/Goods_Pict.webp?8",
+    "en": "Firming Neck Mask, 20 g",
+    "ja": "ネックマスク 20g",
+    "vi": "Mặt nạ cổ 20 g"
+   },
+   {
+    "code": "v245",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6747dd7701c7e/Goods_Pict.webp?14",
+    "en": "Revitalizing Neck Mask, 20 g",
+    "ja": "ゴールド ネックマスク 20g",
+    "vi": "Mặt nạ cổ cao cấp 20 g"
+   },
+   {
+    "code": "v153",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6723792ac507a/Goods_Pict.webp?9",
+    "en": "Bust Care Mask, 25 g",
+    "ja": "バストケアマスク 25g",
+    "vi": "Mặt nạ chăm sóc ngực 25 g"
+   },
+   {
+    "code": "v247",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747e05a7f69e/Goods_Pict.webp?8",
+    "en": "Bust Firming Care Mask, 20 g",
+    "ja": "バスト ハリケアマスク 20g",
+    "vi": "Mặt nạ săn mịn vùng ngực 20 g"
+   },
+   {
+    "code": "v246",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747deaea6f0e/Goods_Pict.webp?12",
+    "en": "Abdomen Care Mask, 25 g",
+    "ja": "お腹用ケアマスク 25g",
+    "vi": "Mặt nạ chăm sóc vùng bụng 25 g"
+   },
+   {
+    "code": "v248",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747e1b9ce456/Goods_Pict.webp?10",
+    "en": "Peach Hydrating Hip Mask, 30 g",
+    "ja": "ピーチ保湿ヒップマスク 30g",
+    "vi": "Mặt nạ mông hương đào 30 g"
+   },
+   {
+    "code": "e467",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2022/02/09/3c24600203283bfb7873607fdd56d880-cr-627x627.jpg",
+    "en": "LAURA-MIER Hand & Foot Mask Set",
+    "ja": "LAURA-MIER ハンド＆フットマスクセット",
+    "vi": "LAURA-MIER Bộ mặt nạ tay & chân"
+   },
+   {
+    "code": "v220",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6745805848f45/Goods_Pict.webp?6",
+    "en": "Nourishing Hand Mask, 40 g",
+    "ja": "ハンドマスク 40g",
+    "vi": "Mặt nạ tay 40 g"
+   },
+   {
+    "code": "v221",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674580c8f260c/Goods_Pict.webp?7",
+    "en": "Nourishing Foot Mask, 40 g",
+    "ja": "フットマスク 40g",
+    "vi": "Mặt nạ chân 40 g"
+   },
+   {
+    "code": "e349",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/07/29/9748fa402aed72e7cef1c023c3e6f4b8-cr-627x627.jpg",
+    "en": "LAURA-MIER Nourishing Foot Masks, 3 pcs",
+    "ja": "LAURA-MIER フットマスク 3枚",
+    "vi": "LAURA-MIER Mặt nạ chân, 3 miếng"
+   },
+   {
+    "code": "e496",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/02/29/1a2a40112606133e8cbfb081d9e664c8-cr-627x627.jpg",
+    "en": "Intimate Area Care Mask, 3 pcs",
+    "ja": "デリケートゾーンマスク 3枚",
+    "vi": "Mặt nạ chăm sóc vùng kín, 3 miếng"
+   }
+  ],
+  "total": 22,
+  "packs": [],
+  "more": [
+   {
+    "code": "v340",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_676119ac10954/Goods_Pict.webp?8",
+    "en": "Rose Bust Mask (OEM orders only)",
+    "ja": "ローズ バストマスク（OEM専用）",
+    "vi": "Mặt nạ ngực hoa hồng (chỉ nhận OEM)"
    }
   ]
  },
@@ -249,11 +340,33 @@
     "en": "ERENMAX Radiance Cream, 10 g",
     "ja": "ERENMAX 透明感クリーム 10g",
     "vi": "ERENMAX Kem làm sáng 10 g"
+   },
+   {
+    "code": "e451",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/09/08/1149b20afeda8fc0d8e8ddd4c310d2dc-cr-627x627.jpg",
+    "en": "ERENMAX Tripeptide Firming Eye Cream, 20 g",
+    "ja": "ERENMAX 3種ペプチド アイクリーム 20g",
+    "vi": "ERENMAX Kem mắt tripeptide 20 g"
    }
   ],
-  "total": 3,
+  "total": 6,
   "packs": [],
-  "more": []
+  "more": [
+   {
+    "code": "v244",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747dab54fd44/Goods_Pict.webp?11",
+    "en": "Volcanic Mud Mask, 100 g",
+    "ja": "火山泥パック 100g",
+    "vi": "Mặt nạ bùn núi lửa 100 g"
+   },
+   {
+    "code": "v243",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6747d507926e1/Goods_Pict.webp?9",
+    "en": "Moisturizing Massage Cream, 100 g",
+    "ja": "保湿マッサージクリーム 100g",
+    "vi": "Kem massage dưỡng ẩm 100 g"
+   }
+  ]
  },
  {
   "key": "clean",
@@ -434,74 +547,6 @@
   "total": 8,
   "packs": [],
   "more": []
- },
- {
-  "key": "body",
-  "en": "Body, hand & foot",
-  "ja": "ボディ・ハンド・フット",
-  "vi": "Cơ thể, tay & chân",
-  "items": [
-   {
-    "code": "e467",
-    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2022/02/09/3c24600203283bfb7873607fdd56d880-cr-627x627.jpg",
-    "en": "LAURA-MIER Hand & Foot Mask Set",
-    "ja": "LAURA-MIER ハンド＆フットマスクセット",
-    "vi": "LAURA-MIER Bộ mặt nạ tay & chân"
-   }
-  ],
-  "total": 8,
-  "packs": [],
-  "more": [
-   {
-    "code": "v220",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6745805848f45/Goods_Pict.webp?6",
-    "en": "Nourishing Hand Mask, 40 g",
-    "ja": "ハンドマスク 40g",
-    "vi": "Mặt nạ tay 40 g"
-   },
-   {
-    "code": "v221",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_674580c8f260c/Goods_Pict.webp?7",
-    "en": "Nourishing Foot Mask, 40 g",
-    "ja": "フットマスク 40g",
-    "vi": "Mặt nạ chân 40 g"
-   },
-   {
-    "code": "v326",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6760df62a30fd/Goods_Pict.webp?8",
-    "en": "Firming Neck Mask, 20 g",
-    "ja": "ネックマスク 20g",
-    "vi": "Mặt nạ cổ 20 g"
-   },
-   {
-    "code": "v245",
-    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6747dd7701c7e/Goods_Pict.webp?14",
-    "en": "Revitalizing Neck Mask, 20 g",
-    "ja": "ゴールド ネックマスク 20g",
-    "vi": "Mặt nạ cổ cao cấp 20 g"
-   },
-   {
-    "code": "v248",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747e1b9ce456/Goods_Pict.webp?10",
-    "en": "Peach Hydrating Hip Mask, 30 g",
-    "ja": "ピーチ保湿ヒップマスク 30g",
-    "vi": "Mặt nạ mông hương đào 30 g"
-   },
-   {
-    "code": "v244",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6747dab54fd44/Goods_Pict.webp?11",
-    "en": "Volcanic Mud Mask, 100 g",
-    "ja": "火山泥パック 100g",
-    "vi": "Mặt nạ bùn núi lửa 100 g"
-   },
-   {
-    "code": "v243",
-    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6747d507926e1/Goods_Pict.webp?9",
-    "en": "Moisturizing Massage Cream, 100 g",
-    "ja": "保湿マッサージクリーム 100g",
-    "vi": "Kem massage dưỡng ẩm 100 g"
-   }
-  ]
  },
  {
   "key": "makeup",
