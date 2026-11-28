@@ -248,6 +248,8 @@
   "total": 20,
   "packs": [
    {
+    "plain": true,
+    "tone": "#8fb4c4",
     "crop": "background-size:260%;background-position:100% 100%",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67481f2cad489/Goods_Pict.webp?12",
     "en": "10 ml ampoule, clear vial",
@@ -341,6 +343,8 @@
     ]
    },
    {
+    "plain": true,
+    "tone": "#b9772f",
     "crop": "background-size:260%;background-position:100% 100%",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6748268f73d10/Goods_Pict.webp?8",
     "en": "10 ml ampoule, amber vial",
@@ -385,6 +389,8 @@
     ]
    },
    {
+    "plain": true,
+    "tone": "#9d2f4c",
     "crop": "aspect-ratio:2/1;background-size:125%;background-position:35% 88%",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6734244ebf525/Goods_Pict.webp?9",
     "en": "4 ml × 3 ampoule sets",
@@ -1038,6 +1044,8 @@
   "total": 31,
   "packs": [
    {
+    "plain": false,
+    "tone": "#8fb4c4",
     "crop": "",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_685a1faa23322/Goods_Pict.webp?6",
     "en": "500 g pump bottle",
@@ -1166,6 +1174,8 @@
     ]
    },
    {
+    "plain": false,
+    "tone": "#8fb4c4",
     "crop": "",
     "img": "https://www.elgvip.com.tw/upload/Goods/Goods_674fe8b285cf6/Goods_Pict.webp?16",
     "en": "1,000 g pump bottle",
@@ -1224,6 +1234,8 @@
     ]
    },
    {
+    "plain": false,
+    "tone": "#8fb4c4",
     "crop": "",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_689165d4d2337/Goods_Pict.webp?6",
     "en": "Capsules, 1,000 pcs per bag",
@@ -1372,6 +1384,8 @@
   "total": 21,
   "packs": [
    {
+    "plain": false,
+    "tone": "#8fb4c4",
     "crop": "",
     "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_675fdee48a77e/Goods_Pict.webp?18",
     "en": "Unlabelled sheet mask pouch",

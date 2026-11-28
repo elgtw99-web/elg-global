@@ -218,8 +218,15 @@ def page(lang):
             return f'<div class="crop" role="img" aria-label="{e(p[lang])}" style="background-image:url({p["img"]});{p["crop"]}"></div>'
         return f'<img src="{p["img"]}" alt="{e(p[lang])}" loading="lazy">'
 
+    def vial_panel(p):
+        # 沒有夠好的實拍照前，用線條瓶身圖示取代廣告圖
+        icon = (f'<svg viewBox="0 0 24 56" aria-hidden="true" style="color:{p["tone"]}"><rect x="7" y="2" width="10" height="7" rx="1.5"/>'
+                '<path d="M8 9v5c-3 2-5 4-5 8v28a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4V22c0-4-2-6-5-8V9"/><path class="fill" d="M3.8 28h16.4v22a3 3 0 0 1-3 3H6.8a3 3 0 0 1-3-3z"/></svg>')
+        return f'<article class="vials"><header>{icon}<h4>{e(p[lang])}</h4></header><div class="rows">{chips(p["items"])}</div></article>'
+
     def group(c):
         packs = "".join(
+            vial_panel(p) if p.get("plain") else
             f'<article class="pack">{media(p)}<div><h4>{e(p[lang])}</h4><div class="chips">{chips(p["items"])}</div></div></article>'
             for p in c["packs"])
         grid = f'<div class="grid five">{"".join(card(i["img"], i[lang]) for i in c["items"])}</div>' if c["items"] else ""
