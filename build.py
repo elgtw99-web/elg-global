@@ -49,6 +49,7 @@ T = {
  "f_p": t("E.L.G International was established in Tainan, Taiwan in 2011. R&D, production, packaging and regulatory documentation are handled by one team.",
           "E.L.Gは2011年に台湾・台南で設立されました。研究開発、製造、包装、薬事書類まで一つのチームが担当します。",
           "E.L.G được thành lập tại Đài Nam, Đài Loan năm 2011. Một đội ngũ phụ trách trọn vẹn nghiên cứu, sản xuất, đóng gói và hồ sơ pháp lý."),
+ "showroom": t("Our showroom in Tainan, Taiwan", "台湾・台南の自社ショールーム", "Phòng trưng bày của chúng tôi tại Đài Nam, Đài Loan"),
  "q_h": t("Quality you can document", "書類で示せる品質", "Chất lượng có hồ sơ chứng minh"),
  "cert_h": t("ISO 22716:2007 certificate", "ISO 22716:2007 認証書", "Chứng nhận ISO 22716:2007"),
  "cert_no": t("Certificate No.", "認証番号", "Số chứng nhận"),
@@ -219,6 +220,7 @@ def page(lang):
 
 <section id="factory">
   <h2>{r("f_h")}</h2><p class="intro">{r("f_p")}</p>
+  <figure class="shot"><img src="{up}img/showroom.jpg" width="270" height="360" alt="{r("showroom")}" loading="lazy"><figcaption>{r("showroom")}</figcaption></figure>
   <h3 class="sub">{r("q_h")}</h3>
   <div class="grid three">{"".join(f'<div class="box"><h3>{e(q[lang][0])}</h3><p>{e(q[lang][1])}</p></div>' for q in QUALITY)}</div>
   <h3 class="sub">{r("cert_h")}</h3>

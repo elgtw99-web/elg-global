@@ -70,3 +70,4 @@ footer{text-align:center;padding:24px;font-size:12px;color:#888}
 .cert img{border:1px solid #ddd;box-shadow:0 6px 24px #0001}
 .cert dt{font-size:12px;color:#777}.cert dd{margin:0 0 14px;font-weight:600}
 @media(max-width:700px){.cert{grid-template-columns:minmax(0,1fr)}}
+.shot{width:fit-content;max-width:100%;margin:0 auto;text-align:center}.shot img{height:auto;border-radius:12px;margin:0 auto}.shot figcaption{font-size:13px;color:#777;margin-top:8px}
