@@ -248,10 +248,10 @@
   "total": 20,
   "packs": [
    {
-    "plain": true,
+    "plain": false,
     "tone": "#8fb4c4",
-    "crop": "background-size:260%;background-position:100% 100%",
-    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67481f2cad489/Goods_Pict.webp?12",
+    "crop": "",
+    "img": "img/ampoule-clear.jpg",
     "en": "10 ml ampoule, clear vial",
     "ja": "10ml アンプル（透明バイアル）",
     "vi": "Ống 10 ml, lọ trong",
@@ -343,10 +343,10 @@
     ]
    },
    {
-    "plain": true,
+    "plain": false,
     "tone": "#b9772f",
-    "crop": "background-size:260%;background-position:100% 100%",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6748268f73d10/Goods_Pict.webp?8",
+    "crop": "",
+    "img": "img/ampoule-amber.jpg",
     "en": "10 ml ampoule, amber vial",
     "ja": "10ml アンプル（遮光バイアル）",
     "vi": "Ống 10 ml, lọ nâu",
@@ -389,10 +389,10 @@
     ]
    },
    {
-    "plain": true,
+    "plain": false,
     "tone": "#9d2f4c",
-    "crop": "aspect-ratio:2/1;background-size:125%;background-position:35% 88%",
-    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6734244ebf525/Goods_Pict.webp?9",
+    "crop": "",
+    "img": "img/ampoule-sets.jpg",
     "en": "4 ml × 3 ampoule sets",
     "ja": "4ml×3本セット",
     "vi": "Bộ 3 ống 4 ml",

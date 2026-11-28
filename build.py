@@ -217,7 +217,8 @@ def page(lang):
     def media(p):
         if p.get("crop"):
             return f'<div class="crop" role="img" aria-label="{e(p[lang])}" style="background-image:url({p["img"]});{p["crop"]}"></div>'
-        return f'<img src="{p["img"]}" alt="{e(p[lang])}" loading="lazy">'
+        src = up + p["img"] if p["img"].startswith("img/") else p["img"]
+        return f'<img src="{src}" alt="{e(p[lang])}" loading="lazy">'
 
     def vial_panel(p):
         # 沒有夠好的實拍照前，用線條瓶身圖示取代廣告圖
