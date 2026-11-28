@@ -423,9 +423,9 @@
  },
  {
   "key": "capsule",
-  "en": "Skincare capsules",
-  "ja": "美容カプセル",
-  "vi": "Viên nang dưỡng da",
+  "en": "Time capsules",
+  "ja": "タイムカプセル（美容カプセル）",
+  "vi": "Viên nang thời gian (dưỡng da)",
   "items": [
    {
     "code": "e457",
@@ -449,11 +449,95 @@
     "vi": "Viên nang ngọc trai đen, 25 viên"
    },
    {
+    "code": "e510",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/12/24/34951b68eb85948b25b1b8a6e1e07742-cr-627x627.jpg",
+    "en": "EGF Time Capsules, 10 pcs pouch",
+    "ja": "EGFタイムカプセル 10粒パック",
+    "vi": "Viên nang EGF, túi 10 viên"
+   },
+   {
+    "code": "e511",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/12/24/a0e1f6ecaae752158ef4bec27aa8be67-cr-627x627.jpg",
+    "en": "Q10 Firming Time Capsules, 10 pcs pouch",
+    "ja": "Q10ハリ タイムカプセル 10粒パック",
+    "vi": "Viên nang Q10 săn chắc, túi 10 viên"
+   },
+   {
+    "code": "e512",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/12/24/c16c9a5b33abc4826b52d7951b1fde36-cr-627x627.jpg",
+    "en": "Moisture Repair Capsules, 10 pcs pouch",
+    "ja": "うるおいカプセル 10粒パック",
+    "vi": "Viên nang dưỡng ẩm phục hồi, túi 10 viên"
+   },
+   {
+    "code": "e513",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2024/12/24/2a91dc24f16f085163bb82ff0334a466-cr-627x627.jpg",
+    "en": "Black Pearl Capsules, 10 pcs pouch",
+    "ja": "黒真珠カプセル 10粒パック",
+    "vi": "Viên nang ngọc trai đen, túi 10 viên"
+   },
+   {
+    "code": "v175",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6736e9fa1645f/Goods_Pict.webp?11",
+    "en": "Radiance Time Capsules, 30 pcs",
+    "ja": "透明感タイムカプセル 30粒",
+    "vi": "Viên nang làm sáng, 30 viên"
+   },
+   {
+    "code": "v176",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6736ebba222d1/Goods_Pict.webp?9",
+    "en": "Firming Time Capsules, 30 pcs",
+    "ja": "ハリ タイムカプセル 30粒",
+    "vi": "Viên nang săn chắc, 30 viên"
+   },
+   {
+    "code": "v174",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_6736e79f4bc2a/Goods_Pict.webp?11",
+    "en": "Golden Algae Revitalizing Capsules, 30 pcs",
+    "ja": "黄金藻カプセル 30粒",
+    "vi": "Viên nang tảo vàng, 30 viên"
+   },
+   {
+    "code": "v360",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67b6d2152e19f/Goods_Pict.webp?9",
+    "en": "Q10 Radiance Capsules, 40 pcs",
+    "ja": "Q10透明感カプセル 40粒",
+    "vi": "Viên nang Q10 làm sáng, 40 viên"
+   },
+   {
+    "code": "v167",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_67356ab51c7ab/Goods_Pict.webp?13",
+    "en": "Vitamin C Collagen Capsules, 20 pcs",
+    "ja": "ビタミンCコラーゲンカプセル 20粒",
+    "vi": "Viên nang vitamin C collagen, 20 viên"
+   },
+   {
+    "code": "v169",
+    "img": "https://www.elgvip.com.tw/upload/Goods/Goods_67356ed509963/Goods_Pict.webp?11",
+    "en": "Warming Care Capsules, 10 pcs",
+    "ja": "温感ケアカプセル 10粒",
+    "vi": "Viên nang làm ấm, 10 viên"
+   },
+   {
     "code": "e423",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/812c36d1745ef7ba892b76795dcf00d6-cr-627x627.jpg",
     "en": "Essential Oil Bank 9GF Capsules, 30 pcs",
     "ja": "Essential Oil Bank 9GFカプセル 30粒",
     "vi": "Essential Oil Bank Viên nang 9GF, 30 viên"
+   },
+   {
+    "code": "e429",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/773302ed5f3892845e0923b700828a73-cr-627x627.jpg",
+    "en": "Essential Oil Bank CC Cream Capsules, 25 pcs",
+    "ja": "Essential Oil Bank CCクリームカプセル 25粒",
+    "vi": "Essential Oil Bank Viên nang kem CC, 25 viên"
+   },
+   {
+    "code": "e428",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2025/12/17/f9cf2b5559fe98264ab4b33a62b04a66-cr-627x627.jpg",
+    "en": "Essential Oil Bank Hydrating Glow Capsules, 30 pcs",
+    "ja": "Essential Oil Bank うるおいツヤカプセル 30粒",
+    "vi": "Essential Oil Bank Viên nang cấp ẩm rạng rỡ, 30 viên"
    },
    {
     "code": "e426",
@@ -484,14 +568,28 @@
     "vi": "Essential Oil Bank Viên nang chăm sóc lỗ chân lông"
    },
    {
+    "code": "e430",
+    "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/9bfe32070e573c5764636250d0c54916-cr-627x627.jpg",
+    "en": "Essential Oil Bank Silk Protein Capsules, 30 pcs",
+    "ja": "Essential Oil Bank シルクプロテインカプセル 30粒",
+    "vi": "Essential Oil Bank Viên nang protein tơ tằm, 30 viên"
+   },
+   {
     "code": "e432",
     "img": "https://image-cdn-flare.qdm.cloud/q60d4bf275a1cc/image/cache/data/2021/08/30/1507b4191fa68c02bfbd8bcee79641bd-cr-627x627.jpg",
     "en": "Essential Oil Bank Ginger Oil Capsules, 10 pcs",
     "ja": "Essential Oil Bank ジンジャーオイルカプセル 10粒",
     "vi": "Essential Oil Bank Viên tinh dầu gừng, 10 viên"
+   },
+   {
+    "code": "v185",
+    "img": "https://www.elgvip.com.tw/upload/GoodsStyle/Goods_6736fee80e382/Goods_Pict.webp?14",
+    "en": "Capsule Trial Set, 18 pcs",
+    "ja": "カプセルお試しセット 18粒",
+    "vi": "Bộ dùng thử viên nang, 18 viên"
    }
   ],
-  "total": 9,
+  "total": 23,
   "packs": [],
   "more": []
  },
