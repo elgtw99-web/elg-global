@@ -149,8 +149,8 @@ HERITAGE = [
 ]
 
 CATALOG = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
-# 首頁輪播（第一張固定是台南特色面膜拼圖），填 catalog.json 裡的英文品名
-HERO = ["EGF Time Capsules, 30 pcs", "Aloe Gentle Peeling Gel, 100 g", "Black Pearl Capsules, 25 pcs", "Hydrating Peptide Serum, 30 ml"]
+# 首頁輪播（最後一張固定是台南特色面膜拼圖），填 catalog.json 裡的英文品名，順序即播放順序
+HERO = ["Hyaluronic Acid Hydrating Mask, 25 g", "Peptide Gold Collagen Jelly Eye Patches, 60 pcs", "Aloe Gentle Peeling Gel, 100 g", "EGF Time Capsules, 30 pcs", "Fullerene Lip Mask"]
 
 TYPES = [t("OEM (my formula / specification)", "OEM（処方・仕様持ち込み）", "OEM (công thức của tôi)"),
          t("ODM (develop for me)", "ODM（開発から依頼）", "ODM (phát triển giúp tôi)"),
@@ -220,8 +220,8 @@ def page(lang):
     <p><a class="btn" href="#contact">{r("cta")}</a><a class="btn ghost" href="#products">{r("see")}</a></p>
   </div>
   <div class="slider">
-    <div class="slide on"><div class="collage">{"".join(f'<img src="{G}{HERITAGE[i][0]}/Goods_Pict.webp" alt="{e(HERITAGE[i][1][lang])}">' for i in (0, 2, 4, 5))}</div><p>{r("her_h")}</p></div>
-    {"".join(f'<div class="slide"><img src="{by[n]["img"]}" alt="{e(by[n][lang])}"><p>{e(by[n][lang])}</p></div>' for n in HERO)}
+    {"".join(f'<div class="slide{" on" if k == 0 else ""}"><img src="{by[n]["img"]}" alt="{e(by[n][lang])}"><p>{e(by[n][lang])}</p></div>' for k, n in enumerate(HERO))}
+    <div class="slide"><div class="collage">{"".join(f'<img src="{G}{HERITAGE[i][0]}/Goods_Pict.webp" alt="{e(HERITAGE[i][1][lang])}">' for i in (0, 2, 4, 5))}</div><p>{r("her_h")}</p></div>
     <div class="dots">{"".join(f'<button type="button" aria-label="{i + 1}"></button>' for i in range(len(HERO) + 1))}</div>
   </div>
 </section>
