@@ -335,7 +335,7 @@ document.querySelectorAll('[data-product]').forEach(a=>a.onclick=()=>{{document.
 const tabs=[...document.querySelectorAll('.tabs button')];
 const show=c=>{{tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===c));document.querySelectorAll('.group').forEach(g=>g.hidden=!!c&&g.dataset.group!==c)}};
 tabs.forEach(b=>b.onclick=()=>show(b.dataset.cat));
-show(tabs[1].dataset.cat);
+show('');
 const slides=[...document.querySelectorAll('.slide')],dots=[...document.querySelectorAll('.dots button')];
 let at=0,timer;
 const go=n=>{{at=n%slides.length;slides.forEach((x,i)=>x.classList.toggle('on',i===at));dots.forEach((x,i)=>x.classList.toggle('on',i===at))}};
