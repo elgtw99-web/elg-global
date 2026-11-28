@@ -50,6 +50,15 @@ T = {
           "E.L.Gは2011年に台湾・台南で設立されました。研究開発、製造、包装、薬事書類まで一つのチームが担当します。",
           "E.L.G được thành lập tại Đài Nam, Đài Loan năm 2011. Một đội ngũ phụ trách trọn vẹn nghiên cứu, sản xuất, đóng gói và hồ sơ pháp lý."),
  "q_h": t("Quality you can document", "書類で示せる品質", "Chất lượng có hồ sơ chứng minh"),
+ "cert_h": t("ISO 22716:2007 certificate", "ISO 22716:2007 認証書", "Chứng nhận ISO 22716:2007"),
+ "cert_no": t("Certificate No.", "認証番号", "Số chứng nhận"),
+ "cert_by": t("Certification body", "認証機関", "Tổ chức chứng nhận"),
+ "cert_scope_l": t("Certified scope", "認証範囲", "Phạm vi chứng nhận"),
+ "cert_scope": t("Manufacture of cosmetics (liquids, emulsions)", "化粧品（液剤・乳剤）の製造", "Sản xuất mỹ phẩm (dạng lỏng, nhũ tương)"),
+ "cert_site_l": t("Certified site", "認証対象所在地", "Địa điểm được chứng nhận"),
+ "cert_site": t("No. 600, Zhaixing 2nd Street, Jiali District, Tainan City, Taiwan", "台湾 台南市佳里区宅興二街600号", "Số 600, đường Zhaixing 2, quận Jiali, thành phố Đài Nam, Đài Loan"),
+ "cert_valid_l": t("Validity", "有効期間", "Hiệu lực"),
+ "cert_view": t("View full size", "拡大して見る", "Xem cỡ lớn"),
  "capsule": t("Single-dose capsules", "使い切りカプセル", "Viên nang một liều"),
  "svc_h": t("What we can make for you", "対応カテゴリー", "Chúng tôi có thể sản xuất"),
  "proc_h": t("From idea to shipment", "企画から出荷まで", "Từ ý tưởng đến giao hàng"),
@@ -87,9 +96,9 @@ T = {
 }
 
 QUALITY = [
- t(("ISO 22716:2007", "Cosmetic Good Manufacturing Practices, certified by AFNOR in August 2024."),
-   ("ISO 22716:2007", "化粧品の製造管理基準（GMP）。2024年8月にAFNOR認証を取得。"),
-   ("ISO 22716:2007", "Thực hành sản xuất tốt mỹ phẩm, được AFNOR chứng nhận tháng 8/2024.")),
+ t(("ISO 22716:2007", "Cosmetic Good Manufacturing Practices, certified by AFNOR ASIA in September 2024."),
+   ("ISO 22716:2007", "化粧品の製造管理基準（GMP）。2024年9月にAFNOR ASIAの認証を取得。"),
+   ("ISO 22716:2007", "Thực hành sản xuất tốt mỹ phẩm, được AFNOR ASIA chứng nhận tháng 9/2024.")),
  t(("Controlled process", "GMP management from raw material control through production to finished-goods release."),
    ("工程管理", "原料管理から製造、出荷判定までGMPに沿って管理します。"),
    ("Kiểm soát quy trình", "Quản lý theo GMP từ nguyên liệu, sản xuất đến xuất xưởng thành phẩm.")),
@@ -115,7 +124,7 @@ STEPS = [
  t(("Product planning", "Define customers, positioning, items, packaging and budget."), ("商品企画", "ターゲット、コンセプト、品目、包装、予算を決定。"), ("Lập kế hoạch", "Xác định khách hàng, định vị, sản phẩm, bao bì và ngân sách.")),
  t(("Formula & sampling", "Choose a proven formula or develop your own, then sample and check stability."), ("処方・試作", "既存処方の選択または新規開発、試作と安定性確認。"), ("Công thức & mẫu thử", "Chọn công thức có sẵn hoặc phát triển riêng, làm mẫu và kiểm tra độ ổn định.")),
  t(("Packaging & labels", "Container selection and label content. Design service quoted separately."), ("包装・表示", "容器の提案と表示内容の整備。デザインは別途見積り。"), ("Bao bì & nhãn", "Tư vấn chai lọ và nội dung nhãn. Thiết kế báo giá riêng.")),
- t(("GMP production", "Filling and packing under ISO 22716."), ("GMP製造", "ISO 22716に基づく充填・包装。"), ("Sản xuất GMP", "Chiết rót và đóng gói theo ISO 22716.")),
+ t(("GMP production", "Filling and packing under GMP management. Certified scope: liquids and emulsions."), ("GMP製造", "GMP管理のもとで充填・包装。認証範囲：液剤・乳剤。"), ("Sản xuất GMP", "Chiết rót, đóng gói theo quản lý GMP. Phạm vi chứng nhận: dạng lỏng và nhũ tương.")),
  t(("Documentation", "PIF preparation and Taiwan product registration. Ask us what your market requires."), ("書類作成", "PIF作成と台湾での製品登録。仕向国の要件はご相談ください。"), ("Hồ sơ", "Lập PIF và đăng ký sản phẩm tại Đài Loan. Hãy trao đổi yêu cầu của thị trường bạn.")),
  t(("Shipment & follow-up", "Delivery arrangement and support for repeat and larger orders."), ("出荷・フォロー", "納品手配と、追加・増量発注のサポート。"), ("Giao hàng & hỗ trợ", "Sắp xếp giao hàng, hỗ trợ đơn lặp lại và mở rộng.")),
 ]
@@ -212,6 +221,13 @@ def page(lang):
   <h2>{r("f_h")}</h2><p class="intro">{r("f_p")}</p>
   <h3 class="sub">{r("q_h")}</h3>
   <div class="grid three">{"".join(f'<div class="box"><h3>{e(q[lang][0])}</h3><p>{e(q[lang][1])}</p></div>' for q in QUALITY)}</div>
+  <h3 class="sub">{r("cert_h")}</h3>
+  <div class="cert">
+    <a href="{up}img/iso22716.png" target="_blank" rel="noopener" title="{r("cert_view")}"><img src="{up}img/iso22716.png" alt="{r("cert_h")} THC24539-00" loading="lazy"></a>
+    <dl><dt>{r("cert_no")}</dt><dd>THC24539-00</dd><dt>{r("cert_by")}</dt><dd>AFNOR ASIA</dd>
+    <dt>{r("cert_scope_l")}</dt><dd>{r("cert_scope")}</dd><dt>{r("cert_site_l")}</dt><dd>{r("cert_site")}</dd>
+    <dt>{r("cert_valid_l")}</dt><dd>2024-09-26 – 2027-09-25</dd></dl>
+  </div>
 </section>
 
 <section id="services" class="tint">

@@ -66,3 +66,7 @@ footer{text-align:center;padding:24px;font-size:12px;color:#888}
 }
 @media(max-width:520px){form{grid-template-columns:1fr}.three{grid-template-columns:1fr}}
 :lang(ja) h1,:lang(ja) h2{word-break:auto-phrase}
+.cert{display:grid;grid-template-columns:minmax(0,300px) minmax(0,460px);gap:40px;justify-content:center;align-items:center}
+.cert img{border:1px solid #ddd;box-shadow:0 6px 24px #0001}
+.cert dt{font-size:12px;color:#777}.cert dd{margin:0 0 14px;font-weight:600}
+@media(max-width:700px){.cert{grid-template-columns:minmax(0,1fr)}}
